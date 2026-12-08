@@ -188,14 +188,14 @@
    "id": "empty-unclear-gap",
    "status": "known",
    "source_line": 530,
-   "note": "Empty <unclear/> in main text: a gap in the source. Nothing was inserted."
+   "note": "Empty <unclear/> in main text: letters hidden by an ink blot on the scanned page (not a lacuna in the edition). Supplied in the corpus inside angle brackets; see orthotext/supplements.json."
   },
   {
    "key": "de-civitate-dei|1|empty-unclear-gap|L531",
    "id": "empty-unclear-gap",
    "status": "known",
    "source_line": 531,
-   "note": "Empty <unclear/> in main text: a gap in the source. Nothing was inserted."
+   "note": "Empty <unclear/> in main text: letters hidden by an ink blot on the scanned page (not a lacuna in the edition). Supplied in the corpus inside angle brackets; see orthotext/supplements.json."
   },
   {
    "key": "de-civitate-dei|20|heading-from-p|book",

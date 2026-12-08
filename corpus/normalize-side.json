@@ -1516,6 +1516,24 @@
       "originalKeyAttestedElsewhere": 0
     },
     {
+      "ref": "1.7",
+      "idx": 101,
+      "original": "e",
+      "corrected": "⟨ill⟩e",
+      "class": "supplement",
+      "reason": "ink blot at the top-left of p. 13 of the scanned Harvard copy covers the start of line 1; only the final e is legible",
+      "evidence": "Scan: https://archive.org/details/corpusscriptoru20wiengoog/page/n43/mode/1up (p. 13, line 1). Hoffmann's apparatus for p. 13 records no variant here. Dombart, Teubner 2nd ed. 1877, vol. 1 reads 'ille mirabiliter temperavit': https://archive.org/details/decivitatedeilib01auguuoft/page/n23/mode/1up. The Wikisource witness also reads 'ille'. Decision approved by the project owner, 2026-12-08."
+    },
+    {
+      "ref": "1.7",
+      "idx": 110,
+      "original": "isitabo",
+      "corrected": "⟨V⟩isitabo",
+      "class": "supplement",
+      "reason": "same ink blot covers the first letter of p. 13, line 2 (start of the quotation of Ps. 88, 33)",
+      "evidence": "Scan: https://archive.org/details/corpusscriptoru20wiengoog/page/n43/mode/1up (p. 13, line 2). Hoffmann's apparatus for p. 13 records no variant here. Dombart, Teubner 2nd ed. 1877, vol. 1 reads 'Visitabo in virga': https://archive.org/details/decivitatedeilib01auguuoft/page/n23/mode/1up. The Wikisource witness also reads 'Visitabo'. The capital follows Dombart; Hoffmann's own capitalisation at this point is not visible. Decision approved by the project owner, 2026-12-08."
+    },
+    {
       "ref": "2.19",
       "idx": 56,
       "original": "est.3",

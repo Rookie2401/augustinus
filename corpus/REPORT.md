@@ -190,9 +190,9 @@ Note: in all five "kept" cases the milestone falls after 90-100% of the section 
 
 ## Lacunae in the digital source: De civitate Dei 1.7
 
-The CSEL TEI has two empty `<unclear/>` elements in 1.7 (source L530, 531). They are lacunae in the digital source (text not captured), not text; nothing is inserted into the corpus. First gap: after "ille terruit, ille frenauit." and before the fragment "e mirabiliter temperauit, ..." (the corpus text reads "... ille frenauit. e mirabiliter temperauit, qui per prophetam tanto ante dixit: isitabo in uirga ..."). Second gap: after "dixit:" and before the fragment "isitabo in uirga".
+The CSEL TEI has two empty `<unclear/>` elements in 1.7 (source L530, 531). They are gaps in the digital source caused by an ink blot on the scanned page (see gather/PROVENANCE.md), not lacunae in the edition. The missing letters are supplied in the corpus as marked editorial supplements, ⟨ill⟩e and ⟨V⟩isitabo (orthotext/supplements.json; logged in CORRECTIONS.json with class "supplement"). The source as it stands: first gap: after "ille terruit, ille frenauit." and before the fragment "e mirabiliter temperauit, ..." (the unsupplemented source text reads "... ille frenauit. e mirabiliter temperauit, qui per prophetam tanto ante dixit: isitabo in uirga ..."). Second gap: after "dixit:" and before the fragment "isitabo in uirga".
 
-What the witness (la.wikisource, revision ids in the manifest) has at the same spot, quoted as evidence only: "euisimas mentes ille terruit, ille frenauit, ille mirabiliter temperauit, qui per prophetam tanto ante dixit: Visitabo in uirga iniquitates eorum et in flagellis peccata ". So at the first gap the witness has "ille" where the CSEL text has the fragment "e" (the witness reading continues ", ille mirabiliter temperauit"), and at the second gap the witness has "Visitabo" where CSEL has the fragment "isitabo". These witness readings are NOT inserted; the lacunae stay recorded in KNOWN-GAPS.json (empty-unclear-gap).
+What the witness (la.wikisource, revision ids in the manifest) has at the same spot, quoted as evidence only: "euisimas mentes ille terruit, ille frenauit, ille mirabiliter temperauit, qui per prophetam tanto ante dixit: Visitabo in uirga iniquitates eorum et in flagellis peccata ". So at the first gap the witness has "ille" where the CSEL text has the fragment "e" (the witness reading continues ", ille mirabiliter temperauit"), and at the second gap the witness has "Visitabo" where CSEL has the fragment "isitabo". The supplements rest on the page image, the silent apparatus of Hoffmann and the printed text of Dombart, not on the witness alone; the gaps stay recorded in KNOWN-GAPS.json (empty-unclear-gap).
 
 ## Headings that sit in the body text (found by the collation; not changed)
 
@@ -206,7 +206,7 @@ Outliers: Conf 2.1.1 [unit-boundary]; Conf 12.4.4 [unit-boundary]; Conf 12.5.5 [
 
 Aligned substitutions by class: confessiones: i=570, ii=17, iii=106, iv=613; de-civitate-dei: i=3595, ii=48, iii=145, iv=1416.
 
-Corrections applied to the corpus: 113 (generated: 113; class ii 37, class iii 76); stale (not applicable): 0. Unreconciled (left as printed): class ii 145, class iii (sic, differing from witness) 175, class iv 2029.
+Corrections applied to the corpus: 115 (generated: 113; class ii 37, class iii 76); stale (not applicable): 0. Unreconciled (left as printed): class ii 145, class iii (sic, differing from witness) 175, class iv 2029.
 
 ## Short and long units
 
@@ -326,7 +326,7 @@ Count: Confessiones 186, De civitate Dei 336 (in-note occurrences are excluded w
 
 ## `<unclear>` items (main text)
 
-Count: Confessiones 0, De civitate Dei 2 (in notes, excluded: Confessiones 0, De civitate Dei 3). Empty `<unclear/>` elements are logged gaps; nothing is inserted into the text. First 40:
+Count: Confessiones 0, De civitate Dei 2 (in notes, excluded: Confessiones 0, De civitate Dei 3). Empty `<unclear/>` elements are logged gaps; the two in De civitate Dei 1.7 carry marked editorial supplements (orthotext/supplements.json). First 40:
 
 - 1.7 (L530): EMPTY gap; before "simas mentes ille terruit, ille frenauit." after "e mirabiliter temperauit, qui per prophetam tanto ante dixit:"
 - 1.7 (L531): EMPTY gap; before "mirabiliter temperauit, qui per prophetam tanto ante dixit:" after "isitabo in uirga iniquitates eorum et in flagellis p"

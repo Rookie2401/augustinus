@@ -260,7 +260,7 @@ try {
   const corr = JSON.parse(fs.readFileSync(path.join(CORPUS, 'CORRECTIONS.json'), 'utf8'));
   const gen = JSON.parse(fs.readFileSync(path.join(HERE, 'corrections.generated.json'), 'utf8'));
   corr.count === corr.corrections.length ? ok('CORRECTIONS.json count field matches its list (' + corr.count + ')') : out.fail.push('CORRECTIONS.json count differs from list length');
-  gen.corrections.length === corr.corrections.length ? ok('corrections.generated.json and CORRECTIONS.json hold the same number of corrections (' + gen.corrections.length + ')') : out.fail.push('corrections.generated.json (' + gen.corrections.length + ') and CORRECTIONS.json (' + corr.corrections.length + ') differ in size: pipeline not at its fixed point');
+  gen.corrections.length === corr.corrections.filter((c) => c.class !== 'supplement').length ? ok('corrections.generated.json and CORRECTIONS.json hold the same number of corrections (' + gen.corrections.length + ')') : out.fail.push('corrections.generated.json (' + gen.corrections.length + ') and CORRECTIONS.json (' + corr.corrections.length + ') differ in size: pipeline not at its fixed point');
   const stale = log.furnitureStaleCorrections || [];
   stale.length ? out.fail.push(stale.length + ' stale correction(s) in normalize-log.json') : ok('no stale corrections');
   // each applied correction really is in the corpus at ref/idx

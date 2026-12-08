@@ -51,7 +51,7 @@ export function renderSiteAbout(works) {
   <h2>Known limitations</h2>
   <ul>
     <li>The text is corrected OCR of the printed editions. It is not a proofread transcription and still contains OCR errors.</li>
-    <li>De civitate Dei 1.7 has two gaps caused by an ink blot on the scanned page (not lacunae in the edition): the text shows &ldquo;e mirabiliter&rdquo; and &ldquo;isitabo&rdquo; where other editions read &ldquo;ille mirabiliter&rdquo; and &ldquo;Visitabo&rdquo;. Nothing has been inserted; see the provenance record.</li>
+    <li>De civitate Dei 1.7 has two gaps caused by an ink blot on the scanned page (not lacunae in the edition): the scan shows only &ldquo;e mirabiliter&rdquo; and &ldquo;isitabo&rdquo;. The lost letters are supplied in angle brackets, &ldquo;⟨ill⟩e&rdquo; and &ldquo;⟨V⟩isitabo&rdquo;, from Dombart&rsquo;s Teubner edition; see the provenance record.</li>
     <li>Apparatus, footnotes, page and line numbers were removed; chapter and section numbering follows the source markup.</li>
   </ul>
   <h2>Provenance files</h2>

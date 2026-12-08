@@ -1,0 +1,23 @@
+{
+  "description": "Editorial supplements: letters physically lost in the scanned copy behind the digital source, supplied inside angle brackets ⟨ ⟩. Only for damage to the scan (not lacunae in the edition, not OCR misreadings), only where the edition's own apparatus records no variant and a named printed edition supplies the reading. Each entry must match exactly one token (original preceded by 'before') or normalize.mjs stops.",
+  "supplements": [
+    {
+      "work": "de-civitate-dei",
+      "ref": "1.7",
+      "before": "frenauit.",
+      "original": "e",
+      "corrected": "⟨ill⟩e",
+      "reason": "ink blot at the top-left of p. 13 of the scanned Harvard copy covers the start of line 1; only the final e is legible",
+      "evidence": "Scan: https://archive.org/details/corpusscriptoru20wiengoog/page/n43/mode/1up (p. 13, line 1). Hoffmann's apparatus for p. 13 records no variant here. Dombart, Teubner 2nd ed. 1877, vol. 1 reads 'ille mirabiliter temperavit': https://archive.org/details/decivitatedeilib01auguuoft/page/n23/mode/1up. The Wikisource witness also reads 'ille'. Decision approved by the project owner, 2026-12-08."
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "1.7",
+      "before": "dixit:",
+      "original": "isitabo",
+      "corrected": "⟨V⟩isitabo",
+      "reason": "same ink blot covers the first letter of p. 13, line 2 (start of the quotation of Ps. 88, 33)",
+      "evidence": "Scan: https://archive.org/details/corpusscriptoru20wiengoog/page/n43/mode/1up (p. 13, line 2). Hoffmann's apparatus for p. 13 records no variant here. Dombart, Teubner 2nd ed. 1877, vol. 1 reads 'Visitabo in virga': https://archive.org/details/decivitatedeilib01auguuoft/page/n23/mode/1up. The Wikisource witness also reads 'Visitabo'. The capital follows Dombart; Hoffmann's own capitalisation at this point is not visible. Decision approved by the project owner, 2026-12-08."
+    }
+  ]
+}

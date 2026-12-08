@@ -28,3 +28,12 @@ test('tokenize handles combining marks, empty and punctuation-only', () => {
   assert.deepEqual(tokenize('...'), [{ type: 'text', value: '...' }]);
   assert.deepEqual(tokenize('pa\u0304x'), [{ type: 'word', value: 'pa\u0304x' }]);
 });
+
+test('editorial supplement brackets stay inside one word and are ignored by the key', () => {
+  const toks = tokenize('frenauit. ⟨ill⟩e mirabiliter: ⟨V⟩isitabo');
+  const words = toks.filter((t) => t.type === 'word').map((t) => t.value);
+  assert.deepEqual(words, ['frenauit', '⟨ill⟩e', 'mirabiliter', '⟨V⟩isitabo']);
+  assert.equal(normalizeKey('⟨ill⟩e'), 'ille');
+  assert.equal(normalizeKey('⟨V⟩isitabo'), 'uisitabo');
+  assert.equal(toks.map((t) => t.value).join(''), 'frenauit. ⟨ill⟩e mirabiliter: ⟨V⟩isitabo');
+});

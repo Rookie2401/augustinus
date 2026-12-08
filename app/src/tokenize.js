@@ -14,7 +14,8 @@
 //   Non-Latin letters (e.g. Greek) are left as lowercase letters unchanged.
 
 /** Matches a run of letters (any script) with combining marks; internal apostrophes are NOT included. */
-const WORD_RE = /[\p{L}\p{M}]+/gu;
+// Editorial supplement brackets (⟨ ⟩) inside a word stay part of it, so "⟨ill⟩e" is one word with key "ille".
+const WORD_RE = /[\p{L}\p{M}⟨⟩]*[\p{L}\p{M}][\p{L}\p{M}⟨⟩]*/gu;
 
 export function normalizeKey(surface) {
   let s = String(surface ?? '').normalize('NFD').replace(/\p{M}+/gu, '').toLowerCase();

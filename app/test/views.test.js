@@ -118,7 +118,7 @@ test('site about: per-work facts come from work.json; limitations; relative prov
   assert.equal((out.match(/Fixture Editor/g) || []).length, 2);
   assert.match(out, /0000000000000000000000000000000000000000/);
   assert.match(out, /href="https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/"/);
-  assert.match(out, /still contains OCR errors/); assert.match(out, /1\.7/); assert.match(out, /two gaps caused by an ink blot/);
+  assert.match(out, /still contains OCR errors/); assert.match(out, /1\.7/); assert.match(out, /two gaps caused by an ink blot/); assert.match(out, /⟨ill⟩e/);
   assert.match(out, /licence of the application code itself has not yet been decided/);
   for (const [f] of PROVENANCE_FILES) assert.match(out, new RegExp(`href="provenance/${f.replace('.', '\\.')}"`));
   assert.doesNotMatch(out, /href="\//);

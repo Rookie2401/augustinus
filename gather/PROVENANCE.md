@@ -91,7 +91,7 @@ Full detail with source line numbers: `corpus/REPORT.md`,
 - **Chapter headings in books 15–22** are taken from the paragraph following
   each printed "CAPUT n" label (pattern-based inference, 189 chapters).
 
-## Known gaps (reported, not filled)
+## Known gaps (reported; only 1.7 supplied, in angle brackets)
 
 - **De civitate Dei 1.7**: two gaps where the digital source has an empty
   `<unclear/>`. Checked against the page image on 2026-12-07: they are scan
@@ -105,13 +105,16 @@ Full detail with source line numbers: `corpus/REPORT.md`,
   <https://archive.org/details/decivitatedeilib01auguuoft/page/n23/mode/1up>)
   reads "ille frenavit, ille mirabiliter temperavit, qui per prophetam tanto
   ante dixit: Visitabo in virga ..." and the Wikisource witness agrees
-  ("ille", "Visitabo"). The corpus still shows the damaged reading
-  ("e mirabiliter", "isitabo"); nothing has been inserted pending a decision.
+  ("ille", "Visitabo"). By the project owner's decision of 2026-12-08 the lost letters are
+  supplied as marked editorial supplements, "⟨ill⟩e mirabiliter" and
+  "⟨V⟩isitabo" (`orthotext/supplements.json`; logged in
+  `corpus/CORRECTIONS.json` with class "supplement"). Everything inside
+  ⟨ ⟩ is not legible in the scan; the capital V follows Dombart.
   Separately, the source ends the preceding clause "ille frenauit." with a
   full stop where the print (p. 12, line 29) appears to have a comma.
 - **De civitate Dei 18.32–18.46**: present in the base text, but the witness
   lacks these chapters, so they have had no completeness cross-check.
-- **OCR errors remain.** 113 tokens were corrected (logged in
+- **OCR errors remain.** 113 tokens were corrected by rule (logged in
   `corpus/CORRECTIONS.json`; 16 rule-generated corrections were rejected on
   review, `corpus/CORRECTIONS-REJECTED.json`). About 2,000 further word-level
   differences from the witness are unreconciled: they mix genuine edition
