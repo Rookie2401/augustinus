@@ -1,0 +1,49 @@
+{
+ "work": "confessiones",
+ "book": 2,
+ "title": "Liber 2 (placeholder)",
+ "chapters": [
+  {
+   "n": "1",
+   "heading": "Caput placeholder <b>&</b>",
+   "sections": [
+    {
+     "n": "1",
+     "ref": "2.1.1",
+     "text": "Sed do eiusmod tempor, incididunt ut labore et dolore magna aliqua."
+    },
+    {
+     "n": "2",
+     "ref": "2.1.2",
+     "text": "Ut enim ad minim veniam; quis nostrud exercitation ullamco.\nVivere uiuus iustus, Iuppiter ueritas: iam ueni."
+    },
+    {
+     "n": "3",
+     "ref": "2.1.3",
+     "text": "Duis aute irure dolor in reprehenderit."
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "heading": null,
+   "sections": [
+    {
+     "n": "1",
+     "ref": "2.2.1",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+     "n": "2",
+     "ref": "2.2.2",
+     "text": "Sed do eiusmod tempor, incididunt ut labore et dolore magna aliqua.\nUt enim ad minim veniam; quis nostrud exercitation ullamco."
+    },
+    {
+     "n": "3",
+     "ref": "2.2.3",
+     "text": "Vivere uiuus iustus, Iuppiter ueritas: iam ueni."
+    }
+   ]
+  }
+ ]
+}

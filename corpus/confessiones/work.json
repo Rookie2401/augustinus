@@ -1,0 +1,146 @@
+{
+  "id": "confessiones",
+  "title": "Confessiones",
+  "author": "Aurelius Augustinus",
+  "language": "la",
+  "refScheme": [
+    "book",
+    "chapter",
+    "section"
+  ],
+  "edition": {
+    "editor": "Pius Knöll",
+    "series": "Corpus scriptorum ecclesiasticorum Latinorum",
+    "volume": "33",
+    "year": "1896",
+    "publisher": "F. Tempsky; G. Freytag (Prague, Vienna, Leipzig)"
+  },
+  "source": {
+    "repo": "OpenGreekAndLatin/csel-dev",
+    "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+    "file": "data/stoa0040/stoa001/stoa0040.stoa001.opp-lat1.xml",
+    "sha256": "733d179607989d38524875d65788644aab32114dd76bbd5c0a143ea14911f07c",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "modifications": "Adapted from the source TEI: critical apparatus, footnotes, page and line furniture removed; lines rejoined; a small number of OCR errors corrected against a second witness (every change is logged in CORRECTIONS.json and FURNITURE-REMOVED.json). Wording and orthography otherwise follow the printed edition.",
+  "books": [
+    {
+      "n": 1,
+      "title": "LIBER PRIMVS.",
+      "file": "book-01.json",
+      "chapters": 20,
+      "sections": 31,
+      "words": 5185,
+      "sha256": "a4515cd3a433af8287150373bed36cc1141825df5636655cbf8c89f07bfa603e"
+    },
+    {
+      "n": 2,
+      "title": "LIBER SECVNDVS.",
+      "file": "book-02.json",
+      "chapters": 10,
+      "sections": 18,
+      "words": 2766,
+      "sha256": "26563b9922fae79223ace8b1d7ef3da9f8b70f62ab72a766b2b3485b6355a16a"
+    },
+    {
+      "n": 3,
+      "title": "LIBER TERTIVS.",
+      "file": "book-03.json",
+      "chapters": 12,
+      "sections": 21,
+      "words": 3892,
+      "sha256": "360a118423b6a8cb2c83892de77d7dac5041ecf2862780a715d506322580e958"
+    },
+    {
+      "n": 4,
+      "title": "LIBER QVARTVS.",
+      "file": "book-04.json",
+      "chapters": 16,
+      "sections": 31,
+      "words": 5064,
+      "sha256": "74ad1add809c3755d274118ed463428a084349472aa5b40435d9b2125eb3d1ad"
+    },
+    {
+      "n": 5,
+      "title": "LIBER QVINTVS.",
+      "file": "book-05.json",
+      "chapters": 14,
+      "sections": 25,
+      "words": 4699,
+      "sha256": "3562aa4c62b9f5d37410f409ee2d5bd09858b10e4205b4a2167ecf6b1fa37576"
+    },
+    {
+      "n": 6,
+      "title": "LIBER SEXTVS.",
+      "file": "book-06.json",
+      "chapters": 16,
+      "sections": 26,
+      "words": 5406,
+      "sha256": "0c150f87869358f16c52e5b5677358a9f68c27f95ae3570e7e224d424b6cf7de"
+    },
+    {
+      "n": 7,
+      "title": "LIBER SEPTIMVS.",
+      "file": "book-07.json",
+      "chapters": 21,
+      "sections": 27,
+      "words": 5941,
+      "sha256": "7c0f06658f305aecc26b9ac83f45f2f2da8e22f6177ed6db30f7ea36e6b2de18"
+    },
+    {
+      "n": 8,
+      "title": "LIBER OCTAVVS.",
+      "file": "book-08.json",
+      "chapters": 12,
+      "sections": 30,
+      "words": 5645,
+      "sha256": "1c3cf00eb37f5e42dc620d9149df390ac5d57f7eeb6301d9570d8a1181242e8b"
+    },
+    {
+      "n": 9,
+      "title": "LIBER NONVS.",
+      "file": "book-09.json",
+      "chapters": 13,
+      "sections": 37,
+      "words": 6032,
+      "sha256": "6958a1eacff1d51377bc68e58ed0f4e203bcfd4b693bfe5a9204a3279568f459"
+    },
+    {
+      "n": 10,
+      "title": "LIBER DECIMVS.",
+      "file": "book-10.json",
+      "chapters": 43,
+      "sections": 70,
+      "words": 11612,
+      "sha256": "9a5ac8354a5f47d5410a43382b2224aab1133dc6e978575ced5b04fae9c5f74c"
+    },
+    {
+      "n": 11,
+      "title": "LIBER VNDECIMVS.",
+      "file": "book-11.json",
+      "chapters": 31,
+      "sections": 41,
+      "words": 6772,
+      "sha256": "eb248d0b921c22a0cae038933456a6534f4a8053d5673219955e4bb15c183df3"
+    },
+    {
+      "n": 12,
+      "title": "LIBER DVODECIMVS.",
+      "file": "book-12.json",
+      "chapters": 32,
+      "sections": 43,
+      "words": 7278,
+      "sha256": "a82fe36abf6331a6cd69f38f22134f7dbcd13c256cec5b27cd513586db514eca"
+    },
+    {
+      "n": 13,
+      "title": "LIBER TERTIVS DECIMVS.",
+      "file": "book-13.json",
+      "chapters": 38,
+      "sections": 53,
+      "words": 8695,
+      "sha256": "99d02a8876b5594c7d5c35ab2e84f77e2c3fb532f488bf614de9385fc97ae6d0"
+    }
+  ]
+}

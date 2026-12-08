@@ -1,0 +1,40 @@
+{
+ "work": "civ",
+ "book": 1,
+ "title": "Liber 1 (placeholder)",
+ "chapters": [
+  {
+   "n": "1",
+   "heading": null,
+   "sections": [
+    {
+     "n": null,
+     "ref": "1.1",
+     "text": "Vivere uiuus iustus, Iuppiter ueritas: iam ueni.\nDuis aute irure dolor in reprehenderit."
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "heading": null,
+   "sections": [
+    {
+     "n": null,
+     "ref": "1.2",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nSed do eiusmod tempor, incididunt ut labore et dolore magna aliqua."
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "heading": null,
+   "sections": [
+    {
+     "n": null,
+     "ref": "1.3",
+     "text": "Ut enim ad minim veniam; quis nostrud exercitation ullamco.\nVivere uiuus iustus, Iuppiter ueritas: iam ueni."
+    }
+   ]
+  }
+ ]
+}

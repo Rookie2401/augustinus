@@ -1,0 +1,32 @@
+{
+  "description": "Human-reviewed adjustments to the rule-generated OCR corrections (collate.mjs). 'exclude' leaves the token exactly as it stands in the source; 'override' replaces the generated spelling. Keyed by ref + original token.",
+  "exclude": [
+    {"ref": "5.3.5", "original": "etobscuratum", "reason": "fused 'et obscuratum'; rule would drop 'et'"},
+    {"ref": "10.13.20", "original": "intellegisse", "reason": "not clearly an OCR error; may be the printed reading"},
+    {"ref": "13.26.39", "original": "nuriam", "reason": "second half of a line-split word; rule would duplicate the first half"},
+    {"ref": "16.6", "original": "adimaginem", "reason": "fused 'ad imaginem'; rule would drop 'ad'"},
+    {"ref": "18.31", "original": "sau,", "reason": "second half of split 'E sau'; rule would duplicate"},
+    {"ref": "20.5", "original": "gelis", "reason": "second half of split 'an gelis'; rule would duplicate"},
+    {"ref": "20.6", "original": "etnunc", "reason": "fused 'et nunc'; rule would drop 'et'"},
+    {"ref": "20.6", "original": "eiqui", "reason": "fused 'ei qui'; rule would drop 'ei'"},
+    {"ref": "20.9", "original": "estin", "reason": "fused 'est in'; rule would drop 'in'"},
+    {"ref": "20.14", "original": "hibuit", "reason": "second half of split 'ex hibuit'; rule would duplicate"},
+    {"ref": "20.15", "original": "etpseudopropheta,", "reason": "fused 'et pseudopropheta'; rule would drop 'et'"},
+    {"ref": "20.21", "original": "ib", "reason": "damaged context ('1m ib'); not safely recoverable"},
+    {"ref": "20.7", "original": "Reduceret", "reason": "replacement not certain"},
+    {"ref": "21.7", "original": "Suescere", "reason": "replacement not certain"},
+    {"ref": "21.23", "original": "saecul", "reason": "damaged split context ('sae. cula saecul orum'); rule would duplicate"},
+    {"ref": "22.3", "original": "nOli", "reason": "replacement 'non' not certain"}
+  ],
+  "override": [
+    {"ref": "16.1", "original": "lapheth", "corrected": "Iapheth", "reason": "proper name; l is OCR for capital I"},
+    {"ref": "16.2", "original": "Yestimentum", "corrected": "Vestimentum", "reason": "edition prints capital V"},
+    {"ref": "16.26", "original": "Yernaculus", "corrected": "Vernaculus", "reason": "edition prints capital V"},
+    {"ref": "19.7", "original": "Velum", "corrected": "Verum", "reason": "edition prints capital V"},
+    {"ref": "20.14", "original": "lVidi", "corrected": "Vidi", "reason": "leading l is a misread quotation mark; keep the capital"},
+    {"ref": "21.3", "original": "lHinc,", "corrected": "Hinc,", "reason": "leading l is a misread quotation mark; keep the capital"},
+    {"ref": "21.13", "original": "cSub", "corrected": "Sub", "reason": "leading c is a misread quotation mark; keep the capital"},
+    {"ref": "19.23", "original": "cRespondit,", "corrected": "Respondit,", "reason": "leading c is a misread quotation mark; keep the capital"},
+    {"ref": "19.23", "original": "lIn", "corrected": "In", "reason": "leading l is a misread quotation mark; keep the capital"}
+  ]
+}

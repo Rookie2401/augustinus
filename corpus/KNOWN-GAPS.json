@@ -1,0 +1,299 @@
+{
+ "description": "Documented, non-fatal gaps and inferences. validate.mjs downgrades matching findings from FAIL to WARN; keys use * as glob. Curated file: normalize.mjs does not overwrite it. Regenerated after the furniture/collation pass: stale entries removed.",
+ "gaps": [
+  {
+   "key": "confessiones|10|midsection-milestone|ch15@s22",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 11427,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 15 (L11427) falls inside section 22 after 167 of 176 words (about 95% of the section precede it), so the section straddles chapters 14|15. Witness: heading \"10.14.22\" places section 22 in chapter 14. witness agrees with the CSEL-derived chapter 14; no change."
+  },
+  {
+   "key": "confessiones|11|unjoined-eol-hyphen|11.31.41:principio cae- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 14515,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "confessiones|12|midsection-milestone|ch11@s10",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 14886,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 11 (L14886) falls inside section 10 after 87 of 96 words (about 91% of the section precede it), so the section straddles chapters 10|11. Witness: heading \"12.10.10\" places section 10 in chapter 10. witness agrees with the CSEL-derived chapter 10; no change."
+  },
+  {
+   "key": "confessiones|13|midsection-milestone|ch37@s51",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 18211,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 37 (L18211) falls inside section 51 after 57 of 57 words (about 100% of the section precede it), so the section straddles chapters 36|37. Witness: heading \"13.36.51\" places section 51 in chapter 36. witness agrees with the CSEL-derived chapter 36; no change."
+  },
+  {
+   "key": "confessiones|2|midsection-milestone|ch2@s1",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 1446,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 2 (L1446) falls inside section 1 after 94 of 104 words (about 90% of the section precede it), so the section straddles chapters 1|2. Witness: heading \"2.1.1\" places section 1 in chapter 1. witness agrees with the CSEL-derived chapter 1; no change."
+  },
+  {
+   "key": "confessiones|3|midsection-milestone|ch12@s21",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 2984,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 12 (L2984) falls inside section 21 after 1 of 216 words (about 0% of the section precede it), so the section straddles chapters 11|12. Witness: heading \"3.12.21\" places section 21 in chapter 12. INFERENCE: witness chapter 12 is adjacent to the milestone (consistent with it), so section 21 is assigned to chapter 12; chapter 11 keeps 2 section(s)."
+  },
+  {
+   "key": "confessiones|4|midsection-milestone|ch7@s11",
+   "id": "midsection-milestone",
+   "status": "known",
+   "source_line": 3513,
+   "note": "Chapter-start milestone inside a source section; decision recorded with both pieces of evidence. CSEL: chapter milestone 7 (L3513) falls inside section 11 after 258 of 265 words (about 97% of the section precede it), so the section straddles chapters 6|7. Witness: heading \"4.6.11\" places section 11 in chapter 6. witness agrees with the CSEL-derived chapter 6; no change."
+  },
+  {
+   "key": "confessiones|6|chapter-inferred-from-printed-numeral|ch16@s26",
+   "id": "chapter-inferred-from-printed-numeral",
+   "status": "known",
+   "source_line": 6572,
+   "note": "Chapter 16 inferred from the printed numeral XYI. (OCR of XVI), which continues the milestone sequence. The numeral is now removed from the text and logged in FURNITURE-REMOVED.json. section 26 (L6572) has no chapter milestone but opens with the printed numeral \"XYI.\" (OCR of XVI), which continues the milestone sequence (15 -> 16); chapter 16 started at this section. The numeral is print apparatus and is removed from the text (FURNITURE-REMOVED.json, rule printed-chapter-numeral)."
+  },
+  {
+   "key": "de-civitate-dei|10|empty-unnumbered-div|chapter-nonum@L20039",
+   "id": "empty-unnumbered-div",
+   "status": "known",
+   "source_line": 20039,
+   "note": "Unnumbered chapter div between two consecutive numbered chapters; contains only whitespace after a page break. Dropped; no number consumed."
+  },
+  {
+   "key": "de-civitate-dei|12|unjoined-eol-hyphen|12.28:arum et corpo- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 25618,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|13|empty-unnumbered-div|chapter-nonum@L26470",
+   "id": "empty-unnumbered-div",
+   "status": "known",
+   "source_line": 26470,
+   "note": "Unnumbered chapter div between two consecutive numbered chapters; contains only whitespace after a page break. Dropped; no number consumed."
+  },
+  {
+   "key": "de-civitate-dei|14|chapter-split-at-label|27|28@L29920",
+   "id": "chapter-split-at-label",
+   "status": "known",
+   "source_line": 29920,
+   "note": "Printed chapter heading embedded inside the previous chapter div (no div of its own). Chapter number taken from the printed numeral only; chapter split at that heading."
+  },
+  {
+   "key": "de-civitate-dei|14|unjoined-eol-hyphen|14.27:i placendo de- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 29873,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|14|unjoined-eol-hyphen|14.7:, ut, si cupi- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 28075,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|15|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 32123,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|15|unjoined-eol-hyphen|15.13: in illa quae- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 31035,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|15|unjoined-eol-hyphen|15.24: non quo quic- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 32347,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|16|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 32748,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|17|chapter-split-at-label|23|24@L38684",
+   "id": "chapter-split-at-label",
+   "status": "known",
+   "source_line": 38684,
+   "note": "Printed chapter heading embedded inside the previous chapter div (no div of its own). Chapter number taken from the printed numeral only; chapter split at that heading."
+  },
+  {
+   "key": "de-civitate-dei|17|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 36210,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|17|unjoined-eol-hyphen|17.3: ipsi non per- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 36304,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|17|unjoined-eol-hyphen|17.3: uero ad libe- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 36289,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|18|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 38784,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|18|unjoined-eol-hyphen|18.2:us tamen eius- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 38788,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|19|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 43050,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|19|unjoined-eol-hyphen|19.4: nouit cogita- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 43265,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|1|empty-unclear-gap|L530",
+   "id": "empty-unclear-gap",
+   "status": "known",
+   "source_line": 530,
+   "note": "Empty <unclear/> in main text: a gap in the source. Nothing was inserted."
+  },
+  {
+   "key": "de-civitate-dei|1|empty-unclear-gap|L531",
+   "id": "empty-unclear-gap",
+   "status": "known",
+   "source_line": 531,
+   "note": "Empty <unclear/> in main text: a gap in the source. Nothing was inserted."
+  },
+  {
+   "key": "de-civitate-dei|20|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 45503,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|20|unjoined-eol-hyphen|20.5: hominis ange- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 45722,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|21|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 49124,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|22|heading-from-p|book",
+   "id": "heading-from-p",
+   "status": "known",
+   "source_line": 54821,
+   "note": "In this volume the capitulum after the printed \"CAPUT n\" label is encoded as a <p> rather than <ab><title>; the first <p> after the label was taken as the heading (inference from the uniform pattern in the source)."
+  },
+  {
+   "key": "de-civitate-dei|4|empty-unnumbered-div|chapter-nonum@L8011",
+   "id": "empty-unnumbered-div",
+   "status": "known",
+   "source_line": 8011,
+   "note": "Unnumbered chapter div between two consecutive numbered chapters; contains only whitespace after a page break. Dropped; no number consumed."
+  },
+  {
+   "key": "de-civitate-dei|7|empty-unnumbered-div|chapter-nonum@L13726",
+   "id": "empty-unnumbered-div",
+   "status": "known",
+   "source_line": 13726,
+   "note": "Unnumbered chapter div between two consecutive numbered chapters; contains only whitespace after a page break. Dropped; no number consumed."
+  },
+  {
+   "key": "de-civitate-dei|7|unjoined-eol-hyphen|7.8:r quas uel ad- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 13303,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "de-civitate-dei|8|unjoined-eol-hyphen|8.23: in illa diui- ",
+   "id": "unjoined-eol-hyphen",
+   "status": "known",
+   "source_line": 16583,
+   "note": "End-of-line hyphen followed by a non-letter that is not a recognised marginal line number; word not rejoined, source wording kept verbatim."
+  },
+  {
+   "key": "digit|confessiones|8.4.9|1",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Digit token that is not a marginal line number (OCR debris or part of the text); kept verbatim and listed in FURNITURE-REMOVED.json remainingDigitTokens."
+  },
+  {
+   "key": "digit|confessiones|8.9.21|216",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Digit token that is not a marginal line number (OCR debris or part of the text); kept verbatim and listed in FURNITURE-REMOVED.json remainingDigitTokens."
+  },
+  {
+   "key": "digit|confessiones|11.31.41|1",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Digit token that is not a marginal line number (OCR debris or part of the text); kept verbatim and listed in FURNITURE-REMOVED.json remainingDigitTokens."
+  },
+  {
+   "key": "digit|de-civitate-dei|15.7|9",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Digit token that is not a marginal line number (OCR debris or part of the text); kept verbatim and listed in FURNITURE-REMOVED.json remainingDigitTokens."
+  },
+  {
+   "key": "digit|de-civitate-dei|20.5|108",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Digit token that is not a marginal line number (OCR debris or part of the text); kept verbatim and listed in FURNITURE-REMOVED.json remainingDigitTokens."
+  },
+  {
+   "key": "digit|*|*|0",
+   "id": "digit-token-kept",
+   "status": "known",
+   "note": "Token \"0\" is an OCR rendering of the interjection O (or a source gap); kept verbatim."
+  },
+  {
+   "key": "*|*|angle-char|*",
+   "id": "edition-angle-quotes",
+   "status": "known",
+   "note": "Literal < > characters (decoded from &lt; &gt;) are the edition's quotation marks around quoted speech/passages; they are source text, not markup."
+  }
+ ]
+}

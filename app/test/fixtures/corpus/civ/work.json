@@ -1,0 +1,45 @@
+{
+ "id": "civ",
+ "title": "De civitate Dei",
+ "author": "Placeholder Author",
+ "language": "la",
+ "refScheme": [
+  "book",
+  "chapter"
+ ],
+ "edition": {
+  "editor": "Fixture Editor",
+  "series": "Fixture Series",
+  "volume": "1",
+  "year": 2000,
+  "publisher": "Fixture Press"
+ },
+ "source": {
+  "repo": "https://example.invalid/fixture",
+  "commit": "0000000000000000000000000000000000000000",
+  "file": "fixture.xml",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "books": [
+  {
+   "n": 1,
+   "title": "Liber 1 (placeholder)",
+   "file": "book-01.json",
+   "chapters": 3,
+   "sections": 3,
+   "words": 45,
+   "sha256": "567afc98feb01c4ecabf5d2fceb70fb9c18bcc06e317f3d54e45ea0dd4ae3dec"
+  },
+  {
+   "n": 2,
+   "title": "Liber 2 (placeholder)",
+   "file": "book-02.json",
+   "chapters": 2,
+   "sections": 2,
+   "words": 33,
+   "sha256": "4da9ed980bca5c0f6a83455810f0802dfc7bd12cb439c844acb9c2a081df5392"
+  }
+ ]
+}

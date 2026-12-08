@@ -1,0 +1,32 @@
+{{titulus2
+|Scriptor=Aurelius Augustinus
+|OperaeTitulus=Confessionum Libri Tredecim
+|OperaeWikiPagina=Confessiones
+|Annus=IV saec.
+|AnnusMonstratus=397-401
+|SubTitulus=
+|Genera=theologia
+|Editio= 
+|Fons= [http://www.thelatinlibrary.com/august.html thelatinlibrary.com]
+}}
+{{Textquality|75%}}
+<div class="text">
+*[[Confessiones/Liber Primus|Liber Primus]]
+*[[Confessiones/Liber Secundus|Liber Secundus]]
+*[[Confessiones/Liber Tertius|Liber Tertius]]
+*[[Confessiones/Liber Quartus|Liber Quartus]]
+*[[Confessiones/Liber Quintus|Liber Quintus]]
+*[[Confessiones/Liber Sextus|Liber Sextus]]
+*[[Confessiones/Liber Septimus|Liber Septimus]]
+*[[Confessiones/Liber Octavus|Liber Octavus]]
+*[[Confessiones/Liber Nonus|Liber Nonus]]
+*[[Confessiones/Liber Decimus|Liber Decimus]]
+*[[Confessiones/Liber Undecimus|Liber Undecimus]]
+*[[Confessiones/Liber Duodecimus|Liber Duodecimus]]
+*[[Confessiones/Liber Tertius Decimus|Liber Tertius Decimus]]
+</div>
+{{finis}}
+
+[[en:The Confessions of Saint Augustine (Outler)]]
+[[fr:Les Confessions (Augustin)]]
+[[ru:Исповедь (Августин)]]

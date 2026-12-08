@@ -1,0 +1,29 @@
+{
+ "work": "civ",
+ "book": 2,
+ "title": "Liber 2 (placeholder)",
+ "chapters": [
+  {
+   "n": "1",
+   "heading": null,
+   "sections": [
+    {
+     "n": null,
+     "ref": "2.1",
+     "text": "Duis aute irure dolor in reprehenderit.\nLorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "heading": null,
+   "sections": [
+    {
+     "n": null,
+     "ref": "2.2",
+     "text": "Sed do eiusmod tempor, incididunt ut labore et dolore magna aliqua.\nUt enim ad minim veniam; quis nostrud exercitation ullamco."
+    }
+   ]
+  }
+ ]
+}

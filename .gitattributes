@@ -1,0 +1,2 @@
+# Checksums in corpus/ and sources/ depend on exact bytes: never convert line endings.
+* -text

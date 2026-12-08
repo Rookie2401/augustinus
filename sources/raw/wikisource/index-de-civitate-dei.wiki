@@ -1,0 +1,41 @@
+{{textquality|25%}}
+
+{{titulus2
+|Scriptor= Aurelius Augustinus
+|OperaeTitulus= De civitate Dei
+|OperaeWikiPagina= De civitate Dei
+|Annus=V saec.
+|AnnusMonstratus= 412 - 426
+|SubTitulus=
+|Genera=theologia
+|Editio=
+|Fons= [http://www.thelatinlibrary.com/august.html thelatinlibrary.com]
+}}
+<div class=text>
+'''INDEX'''
+
+*[[De civitate Dei/Prologus|Prologus]] 
+*[[De civitate Dei/Liber I|Liber I]] 
+*[[De civitate Dei/Liber II|Liber II]] 
+*[[De civitate Dei/Liber III|Liber III]] 
+*[[De civitate Dei/Liber IV|Liber IV]] 
+*[[De civitate Dei/Liber V|Liber V]] 
+*[[De civitate Dei/Liber VI|Liber VI]]  
+*[[De civitate Dei/Liber VII|Liber VII]] 
+*[[De civitate Dei/Liber VIII|Liber VIII]] 
+*[[De civitate Dei/Liber IX|Liber IX]] 
+*[[De civitate Dei/Liber X|Liber X]] 
+*[[De civitate Dei/Liber XI|Liber XI]] 
+*[[De civitate Dei/Liber XII|Liber XII]] 
+*[[De civitate Dei/Liber XIII|Liber XIII]] 
+*[[De civitate Dei/Liber XIV|Liber XIV]] 
+*[[De civitate Dei/Liber XV|Liber XV]]
+*[[De civitate Dei/Liber XVI|Liber XVI]]
+*[[De civitate Dei/Liber XVII|Liber XVII]]
+*[[De civitate Dei/Liber XVIII|Liber XVIII]]
+*[[De civitate Dei/Liber XIX|Liber XIX]]
+*[[De civitate Dei/Liber XX|Liber XX]]
+*[[De civitate Dei/Liber XXI|Liber XXI]]
+*[[De civitate Dei/Liber XXII|Liber XXII]]
+</div>
+{{finis}}

@@ -1,0 +1,2437 @@
+{
+  "description": "Side log (not corpus text): sic = token indexes (0-based whitespace tokens of the final section text) lying inside a source <sic>; corrections = corrections applied in this run (ref, idx = token index, original, corrected).",
+  "sic": {
+    "1.4.4": [
+      44
+    ],
+    "1.7.11": [
+      217
+    ],
+    "1.9.14": [
+      70
+    ],
+    "1.11.17": [
+      194
+    ],
+    "1.12.19": [
+      133
+    ],
+    "1.16.26": [
+      197
+    ],
+    "1.20.31": [
+      129
+    ],
+    "2.1.1": [
+      0
+    ],
+    "2.2.2": [
+      9,
+      93
+    ],
+    "2.2.4": [
+      102,
+      103
+    ],
+    "2.3.6": [
+      55
+    ],
+    "2.3.7": [
+      16,
+      89
+    ],
+    "2.3.8": [
+      35
+    ],
+    "2.4.9": [
+      41,
+      88
+    ],
+    "2.6.14": [
+      113
+    ],
+    "3.1.1": [
+      7
+    ],
+    "3.2.3": [
+      176,
+      193,
+      226
+    ],
+    "3.3.5": [
+      38
+    ],
+    "3.3.6": [
+      27
+    ],
+    "3.5.9": [
+      65
+    ],
+    "3.6.10": [
+      223
+    ],
+    "3.8.15": [
+      109
+    ],
+    "3.9.17": [
+      16
+    ],
+    "3.11.20": [
+      174
+    ],
+    "4.1.1": [
+      77,
+      80,
+      131,
+      161,
+      171,
+      172
+    ],
+    "4.2.2": [
+      52
+    ],
+    "4.8.13": [
+      130
+    ],
+    "4.12.18": [
+      20
+    ],
+    "4.15.26": [
+      68
+    ],
+    "4.16.29": [
+      15
+    ],
+    "4.16.30": [
+      58
+    ],
+    "5.2.2": [
+      107
+    ],
+    "5.3.3": [
+      63
+    ],
+    "5.3.4": [
+      15,
+      43,
+      47
+    ],
+    "5.3.5": [
+      87
+    ],
+    "5.6.11": [
+      172
+    ],
+    "5.7.13": [
+      135
+    ],
+    "5.8.14": [
+      230
+    ],
+    "5.13.23": [
+      102
+    ],
+    "5.14.24": [
+      155
+    ],
+    "6.4.6": [
+      24,
+      25
+    ],
+    "6.5.7": [
+      173
+    ],
+    "6.5.8": [
+      186,
+      194
+    ],
+    "6.6.9": [
+      57,
+      294
+    ],
+    "6.6.10": [
+      75
+    ],
+    "6.7.12": [
+      98
+    ],
+    "6.13.23": [
+      56
+    ],
+    "6.14.24": [
+      189,
+      193
+    ],
+    "7.1.2": [
+      52
+    ],
+    "7.3.4": [
+      60,
+      68
+    ],
+    "7.6.8": [
+      332
+    ],
+    "7.6.10": [
+      11
+    ],
+    "7.7.11": [
+      295
+    ],
+    "7.8.12": [
+      29
+    ],
+    "7.9.14": [
+      12,
+      113,
+      128,
+      146,
+      255
+    ],
+    "7.11.17": [
+      34
+    ],
+    "7.12.18": [
+      87
+    ],
+    "7.13.19": [
+      112
+    ],
+    "7.19.25": [
+      97,
+      98,
+      254
+    ],
+    "8.1.1": [
+      63,
+      114
+    ],
+    "8.1.2": [
+      201
+    ],
+    "8.2.3": [
+      152,
+      156,
+      173,
+      181,
+      187,
+      198,
+      199
+    ],
+    "8.2.4": [
+      77,
+      87,
+      91
+    ],
+    "8.3.8": [
+      118,
+      128
+    ],
+    "8.4.9": [
+      17,
+      19
+    ],
+    "8.5.12": [
+      24
+    ],
+    "8.6.13": [
+      45,
+      81
+    ],
+    "8.6.15": [
+      116
+    ],
+    "8.7.16": [
+      9,
+      70,
+      73
+    ],
+    "8.7.17": [
+      8,
+      9
+    ],
+    "8.11.25": [
+      29
+    ],
+    "8.12.29": [
+      26
+    ],
+    "9.1.1": [
+      159,
+      169
+    ],
+    "9.3.5": [
+      133
+    ],
+    "9.4.8": [
+      118
+    ],
+    "9.4.12": [
+      23
+    ],
+    "9.8.17": [
+      9,
+      50,
+      195,
+      199
+    ],
+    "9.8.18": [
+      76
+    ],
+    "9.9.19": [
+      216
+    ],
+    "9.10.25": [
+      167
+    ],
+    "9.12.32": [
+      31,
+      88
+    ],
+    "10.2.2": [
+      38
+    ],
+    "10.3.4": [
+      212
+    ],
+    "10.6.8": [
+      85
+    ],
+    "10.6.9": [
+      111
+    ],
+    "10.10.17": [
+      97,
+      164
+    ],
+    "10.11.18": [
+      88
+    ],
+    "10.13.20": [
+      82
+    ],
+    "10.18.27": [
+      106
+    ],
+    "10.26.37": [
+      86
+    ],
+    "10.27.38": [
+      23
+    ],
+    "10.30.42": [
+      14
+    ],
+    "10.31.43": [
+      16
+    ],
+    "10.31.45": [
+      180
+    ],
+    "10.31.46": [
+      22
+    ],
+    "10.33.50": [
+      83,
+      90,
+      197
+    ],
+    "10.34.52": [
+      27
+    ],
+    "10.35.57": [
+      97,
+      195,
+      199
+    ],
+    "10.36.59": [
+      81,
+      169
+    ],
+    "10.37.60": [
+      60
+    ],
+    "10.37.61": [
+      44
+    ],
+    "10.41.66": [
+      44
+    ],
+    "10.42.67": [
+      136
+    ],
+    "11.8.10": [
+      48
+    ],
+    "11.13.15": [
+      92
+    ],
+    "11.15.20": [
+      44
+    ],
+    "11.31.41": [
+      119,
+      149
+    ],
+    "12.3.3": [
+      95
+    ],
+    "12.5.5": [
+      17
+    ],
+    "12.10.10": [
+      72
+    ],
+    "12.15.19": [
+      77
+    ],
+    "12.15.20": [
+      118
+    ],
+    "12.20.29": [
+      56
+    ],
+    "12.22.31": [
+      156
+    ],
+    "12.26.36": [
+      106
+    ],
+    "13.2.2": [
+      62
+    ],
+    "13.5.6": [
+      34
+    ],
+    "13.13.14": [
+      258
+    ],
+    "13.14.15": [
+      35,
+      143
+    ],
+    "13.18.22": [
+      74
+    ],
+    "13.19.24": [
+      99
+    ],
+    "13.21.30": [
+      11
+    ],
+    "13.22.32": [
+      14
+    ],
+    "13.23.33": [
+      162,
+      233
+    ],
+    "13.25.38": [
+      11,
+      86,
+      103
+    ],
+    "13.26.39": [
+      51,
+      96,
+      99,
+      152
+    ],
+    "13.26.40": [
+      92
+    ],
+    "13.34.49": [
+      219
+    ],
+    "4.21": [
+      143
+    ],
+    "6.pr": [
+      45
+    ],
+    "7.8": [
+      27
+    ],
+    "8.7": [
+      72
+    ],
+    "9.4": [
+      10
+    ],
+    "10.1": [
+      326,
+      358
+    ],
+    "10.3": [
+      66
+    ],
+    "10.28": [
+      165
+    ],
+    "11.23": [
+      125
+    ],
+    "12.2": [
+      135
+    ],
+    "13.24": [
+      204,
+      619,
+      671,
+      678,
+      727,
+      744,
+      919,
+      1269
+    ],
+    "14.1": [
+      148
+    ],
+    "14.2": [
+      211,
+      247,
+      408
+    ],
+    "14.3": [
+      27,
+      29
+    ],
+    "14.8": [
+      4,
+      139
+    ],
+    "14.9": [
+      768,
+      841,
+      879,
+      931
+    ],
+    "14.24": [
+      257,
+      345
+    ],
+    "14.26": [
+      371
+    ],
+    "15.1": [
+      217
+    ],
+    "15.2": [
+      152,
+      400
+    ],
+    "15.5": [
+      53,
+      288
+    ],
+    "15.6": [
+      49
+    ],
+    "15.7": [
+      43
+    ],
+    "15.8": [
+      222
+    ],
+    "15.9": [
+      248
+    ],
+    "15.11": [
+      250
+    ],
+    "15.13": [
+      40,
+      196,
+      441,
+      516,
+      518,
+      676
+    ],
+    "15.15": [
+      439
+    ],
+    "15.20": [
+      8,
+      356,
+      1112
+    ],
+    "15.23": [
+      49,
+      286,
+      1062
+    ],
+    "15.26": [
+      103
+    ],
+    "16.1": [
+      84,
+      124
+    ],
+    "16.2": [
+      332
+    ],
+    "16.4": [
+      328,
+      399
+    ],
+    "16.5": [
+      185
+    ],
+    "16.6": [
+      55,
+      56,
+      66,
+      363
+    ],
+    "16.8": [
+      386,
+      568
+    ],
+    "16.10": [
+      320,
+      620
+    ],
+    "16.12": [
+      219,
+      220
+    ],
+    "16.14": [
+      79
+    ],
+    "16.18": [
+      10
+    ],
+    "16.24": [
+      394
+    ],
+    "16.26": [
+      249,
+      256,
+      699,
+      705,
+      739
+    ],
+    "16.27": [
+      20
+    ],
+    "16.28": [
+      124,
+      226
+    ],
+    "16.29": [
+      40,
+      41,
+      205
+    ],
+    "16.32": [
+      527,
+      536,
+      537
+    ],
+    "16.33": [
+      73
+    ],
+    "16.34": [
+      163,
+      164
+    ],
+    "16.36": [
+      35,
+      76
+    ],
+    "16.37": [
+      138,
+      455
+    ],
+    "16.41": [
+      207
+    ],
+    "16.43": [
+      502,
+      531
+    ],
+    "17.2": [
+      33
+    ],
+    "17.3": [
+      79,
+      81
+    ],
+    "17.4": [
+      139,
+      1030,
+      2005
+    ],
+    "17.5": [
+      38,
+      505,
+      1331
+    ],
+    "17.6": [
+      48,
+      552
+    ],
+    "17.7": [
+      282
+    ],
+    "17.8": [
+      675
+    ],
+    "17.9": [
+      484
+    ],
+    "17.14": [
+      215
+    ],
+    "17.17": [
+      137
+    ],
+    "18.2": [
+      658
+    ],
+    "18.5": [
+      49
+    ],
+    "18.7": [
+      0
+    ],
+    "18.8": [
+      40
+    ],
+    "18.9": [
+      12,
+      247
+    ],
+    "18.17": [
+      131
+    ],
+    "18.23": [
+      127,
+      185,
+      253,
+      259,
+      332,
+      769
+    ],
+    "18.24": [
+      22,
+      124
+    ],
+    "18.27": [
+      291,
+      300
+    ],
+    "18.28": [
+      50,
+      93,
+      105,
+      138,
+      330
+    ],
+    "18.31": [
+      149,
+      296,
+      297,
+      304,
+      343
+    ],
+    "18.32": [
+      139,
+      142,
+      212,
+      228,
+      256,
+      440,
+      441,
+      444,
+      752
+    ],
+    "18.33": [
+      111
+    ],
+    "18.34": [
+      104,
+      149
+    ],
+    "18.35": [
+      762,
+      777,
+      778,
+      895
+    ],
+    "18.39": [
+      67
+    ],
+    "18.44": [
+      3,
+      256
+    ],
+    "18.45": [
+      40,
+      54,
+      536
+    ],
+    "18.46": [
+      256
+    ],
+    "18.47": [
+      278
+    ],
+    "18.49": [
+      205,
+      227
+    ],
+    "18.54": [
+      398
+    ],
+    "19.1": [
+      914,
+      984
+    ],
+    "19.3": [
+      44,
+      720
+    ],
+    "19.4": [
+      499,
+      570,
+      583,
+      584,
+      973,
+      1141,
+      1157
+    ],
+    "19.5": [
+      2,
+      10,
+      135,
+      184
+    ],
+    "19.7": [
+      144
+    ],
+    "19.9": [
+      15
+    ],
+    "19.10": [
+      42
+    ],
+    "19.12": [
+      507
+    ],
+    "19.14": [
+      118,
+      132,
+      133
+    ],
+    "19.17": [
+      57,
+      330
+    ],
+    "19.19": [
+      233,
+      238
+    ],
+    "19.23": [
+      5,
+      6,
+      118,
+      257,
+      390,
+      510,
+      716,
+      720,
+      1464,
+      1504
+    ],
+    "19.24": [
+      12
+    ],
+    "20.1": [
+      381
+    ],
+    "20.5": [
+      150,
+      249,
+      782,
+      893
+    ],
+    "20.6": [
+      9,
+      10,
+      422
+    ],
+    "20.7": [
+      312,
+      756,
+      1049
+    ],
+    "20.9": [
+      416,
+      417,
+      418,
+      845,
+      846,
+      908,
+      983,
+      1190
+    ],
+    "20.10": [
+      62
+    ],
+    "20.12": [
+      152
+    ],
+    "20.14": [
+      121,
+      536
+    ],
+    "20.15": [
+      339,
+      375
+    ],
+    "20.16": [
+      23
+    ],
+    "20.18": [
+      142
+    ],
+    "20.19": [
+      787,
+      994,
+      1062
+    ],
+    "20.21": [
+      383,
+      384
+    ],
+    "20.23": [
+      268,
+      699
+    ],
+    "20.26": [
+      717
+    ],
+    "20.30": [
+      553
+    ],
+    "21.1": [
+      108
+    ],
+    "21.3": [
+      566
+    ],
+    "21.4": [
+      872,
+      914,
+      922
+    ],
+    "21.5": [
+      388
+    ],
+    "21.6": [
+      3
+    ],
+    "21.7": [
+      469
+    ],
+    "21.8": [
+      205
+    ],
+    "21.10": [
+      280,
+      391
+    ],
+    "21.13": [
+      50,
+      178
+    ],
+    "21.15": [
+      354
+    ],
+    "21.21": [
+      141
+    ],
+    "21.23": [
+      131,
+      132,
+      133,
+      225
+    ],
+    "21.24": [
+      598,
+      812
+    ],
+    "21.25": [
+      588
+    ],
+    "21.26": [
+      16,
+      758,
+      795
+    ],
+    "21.27": [
+      80,
+      814,
+      1086
+    ],
+    "22.2": [
+      145
+    ],
+    "22.3": [
+      33,
+      195
+    ],
+    "22.4": [
+      274,
+      300
+    ],
+    "22.5": [
+      180
+    ],
+    "22.6": [
+      86,
+      126
+    ],
+    "22.8": [
+      0,
+      578,
+      605,
+      1072,
+      1968,
+      2487,
+      2730,
+      3737
+    ],
+    "22.11": [
+      471
+    ],
+    "22.12": [
+      358,
+      359
+    ],
+    "22.16": [
+      107
+    ],
+    "22.17": [
+      201,
+      203
+    ],
+    "22.19": [
+      502
+    ],
+    "22.20": [
+      50,
+      265
+    ],
+    "22.21": [
+      230,
+      296
+    ],
+    "22.22": [
+      553
+    ],
+    "22.23": [
+      83
+    ],
+    "22.24": [
+      1167,
+      1400,
+      1402,
+      1631
+    ],
+    "22.26": [
+      292
+    ],
+    "22.28": [
+      126,
+      151
+    ],
+    "22.29": [
+      348,
+      1095,
+      1105,
+      1430
+    ],
+    "22.30": [
+      76,
+      1038
+    ]
+  },
+  "corrections": [
+    {
+      "ref": "1.16.26",
+      "idx": 197,
+      "original": "deus1",
+      "corrected": "deus",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "deus",
+      "attestations": 1055,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.2.2",
+      "idx": 9,
+      "original": "quateiius",
+      "corrected": "quatenus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "quatenus",
+      "attestations": 9,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.3.6",
+      "idx": 55,
+      "original": "ninulentia,",
+      "corrected": "uinulentia,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "vinulentia",
+      "attestations": 2,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.4.9",
+      "idx": 41,
+      "original": "pt,",
+      "corrected": "et,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "et",
+      "attestations": 14260,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.6.12",
+      "idx": 10,
+      "original": "facinus1",
+      "corrected": "facinus",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "facinus",
+      "attestations": 10,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.6.14",
+      "idx": 113,
+      "original": "putredos",
+      "corrected": "putredo",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "putredo,",
+      "attestations": 2,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "3.5.9",
+      "idx": 6,
+      "original": "sanctasI",
+      "corrected": "sanctas",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "sanctas",
+      "attestations": 11,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "4.1.1",
+      "idx": 80,
+      "original": "quiljus",
+      "corrected": "quibus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "quibus",
+      "attestations": 915,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "4.1.1",
+      "idx": 171,
+      "original": "fruons",
+      "corrected": "fruens",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "fruens",
+      "attestations": 5,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "4.1.1",
+      "idx": 172,
+      "original": "tc",
+      "corrected": "te",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "te,",
+      "attestations": 889,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "5.10.18",
+      "idx": 3,
+      "original": "aL",
+      "corrected": "ab",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "ab",
+      "attestations": 1147,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "6.13.23",
+      "idx": 56,
+      "original": "msum",
+      "corrected": "uisum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "visum",
+      "attestations": 31,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "7.6.8",
+      "idx": 332,
+      "original": "essejit",
+      "corrected": "essent",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "essent",
+      "attestations": 190,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "7.9.14",
+      "idx": 113,
+      "original": "Iesn",
+      "corrected": "Iesu",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Iesu",
+      "attestations": 26,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "7.9.14",
+      "idx": 128,
+      "original": "irr",
+      "corrected": "in",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "in",
+      "attestations": 8535,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "7.13.19",
+      "idx": 112,
+      "original": "grajado,",
+      "corrected": "grando,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "grando,",
+      "attestations": 3,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "8.2.3",
+      "idx": 156,
+      "original": "1oparticeps,",
+      "corrected": "particeps,",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "particeps,",
+      "attestations": 13,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "8.12.29",
+      "idx": 26,
+      "original": "\"toIIe",
+      "corrected": "\"tolle",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "'tolle",
+      "attestations": 3,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "9.4.8",
+      "idx": 118,
+      "original": "quodv",
+      "corrected": "quod",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "quod",
+      "attestations": 3679,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.3.4",
+      "idx": 133,
+      "original": "conmemorauL",
+      "corrected": "commemoraui",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "commemoravi.",
+      "attestations": 22,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.3.4",
+      "idx": 212,
+      "original": "mp",
+      "corrected": "me",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "me",
+      "attestations": 839,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.18.27",
+      "idx": 106,
+      "original": "intna",
+      "corrected": "intus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "intus",
+      "attestations": 47,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.22.32",
+      "idx": 8,
+      "original": "conStetur",
+      "corrected": "confitetur",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "confitetur",
+      "attestations": 26,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.26.37",
+      "idx": 86,
+      "original": "nelle",
+      "corrected": "uelle",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "velle",
+      "attestations": 68,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.31.43",
+      "idx": 16,
+      "original": "priusqutam",
+      "corrected": "priusquam",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "priusquam",
+      "attestations": 33,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.31.45",
+      "idx": 180,
+      "original": "milea",
+      "corrected": "miles",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "miles",
+      "attestations": 3,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.33.50",
+      "idx": 197,
+      "original": "ssrm,",
+      "corrected": "sum,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sum,",
+      "attestations": 183,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.34.52",
+      "idx": 27,
+      "original": "seneetute",
+      "corrected": "senectute",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "senectute",
+      "attestations": 4,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.35.57",
+      "idx": 195,
+      "original": "feordis",
+      "corrected": "cordis",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "cordis",
+      "attestations": 65,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.42.67",
+      "idx": 136,
+      "original": "esseta",
+      "corrected": "esset",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "esset",
+      "attestations": 577,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "11.8.10",
+      "idx": 48,
+      "original": "principiuta",
+      "corrected": "principium",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "principium",
+      "attestations": 20,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "11.26.33",
+      "idx": 2,
+      "original": "conStetur",
+      "corrected": "confitetur",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "confitetur",
+      "attestations": 26,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "12.3.3",
+      "idx": 95,
+      "original": "conStetur?",
+      "corrected": "confitetur?",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "confitetur?",
+      "attestations": 26,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "13.2.2",
+      "idx": 62,
+      "original": "ul",
+      "corrected": "uel",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "vel",
+      "attestations": 1497,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "13.13.14",
+      "idx": 258,
+      "original": "utii",
+      "corrected": "ubi",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "'ubi",
+      "attestations": 883,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "13.23.33",
+      "idx": 233,
+      "original": "spd",
+      "corrected": "sed",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sed",
+      "attestations": 3199,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "13.26.39",
+      "idx": 99,
+      "original": "frnctu",
+      "corrected": "fructu",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "fructu",
+      "attestations": 11,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "1.6",
+      "idx": 247,
+      "original": "c:Rtam",
+      "corrected": "castam",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "castam",
+      "attestations": 3,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "2.19",
+      "idx": 56,
+      "original": "est.3",
+      "corrected": "est.",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "est.\"",
+      "attestations": 6686,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "4.18",
+      "idx": 17,
+      "original": "coleretur.I",
+      "corrected": "coleretur",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "coleretur.",
+      "attestations": 11,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "7.9",
+      "idx": 26,
+      "original": "sit,I",
+      "corrected": "sit",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "sit,",
+      "attestations": 849,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 3
+    },
+    {
+      "ref": "7.24",
+      "idx": 208,
+      "original": "conueniat.1",
+      "corrected": "conueniat.",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "conueniat.\"",
+      "attestations": 4,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "10.25",
+      "idx": 308,
+      "original": "quaesiui.1",
+      "corrected": "quaesiui.",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "quaesiui.\"",
+      "attestations": 5,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "14.2",
+      "idx": 408,
+      "original": "camis,",
+      "corrected": "carnis,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "carnis,",
+      "attestations": 140,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "15.5",
+      "idx": 288,
+      "original": "demonstrallit.",
+      "corrected": "demonstrauit.",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "demonstrauit.",
+      "attestations": 10,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "15.8",
+      "idx": 222,
+      "original": "debernus",
+      "corrected": "debemus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "debemus",
+      "attestations": 48,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "15.13",
+      "idx": 518,
+      "original": "secunłU",
+      "corrected": "secundum",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "secundum",
+      "attestations": 448,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "15.20",
+      "idx": 63,
+      "original": "uolebat?1",
+      "corrected": "uolebat?",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "uolebat?\"",
+      "attestations": 17,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "15.20",
+      "idx": 1112,
+      "original": "camis,",
+      "corrected": "carnis,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "carnis,",
+      "attestations": 140,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.1",
+      "idx": 84,
+      "original": "lapheth",
+      "corrected": "Iapheth",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Iapheth",
+      "attestations": 12,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "iapheth",
+      "review": "override: proper name; l is OCR for capital I"
+    },
+    {
+      "ref": "16.2",
+      "idx": 332,
+      "original": "Yestimentum",
+      "corrected": "Vestimentum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Vestimentum",
+      "attestations": 6,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "Uestimentum",
+      "review": "override: edition prints capital V"
+    },
+    {
+      "ref": "16.6",
+      "idx": 55,
+      "original": "dixisLet:",
+      "corrected": "dixisset:",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "dixisset:",
+      "attestations": 53,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.6",
+      "idx": 363,
+      "original": "\\'nonne1,",
+      "corrected": "\\'nonne,",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "\"nonne\",",
+      "attestations": 103,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.14",
+      "idx": 79,
+      "original": "uenent;",
+      "corrected": "uenerit;",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "uenerit;",
+      "attestations": 19,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.26",
+      "idx": 256,
+      "original": "Yernaculus",
+      "corrected": "Vernaculus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Vernaculus",
+      "attestations": 2,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "Uernaculus",
+      "review": "override: edition prints capital V"
+    },
+    {
+      "ref": "16.27",
+      "idx": 20,
+      "original": "interibii",
+      "corrected": "interibit",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "interibit",
+      "attestations": 2,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.28",
+      "idx": 124,
+      "original": "Sanae",
+      "corrected": "Sarrae",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Sarrae",
+      "attestations": 5,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 2
+    },
+    {
+      "ref": "16.28",
+      "idx": 226,
+      "original": "Sanae",
+      "corrected": "Sarrae",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Sarrae",
+      "attestations": 5,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 2
+    },
+    {
+      "ref": "16.29",
+      "idx": 205,
+      "original": "ip",
+      "corrected": "in",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "in",
+      "attestations": 8535,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "16.43",
+      "idx": 531,
+      "original": "geneTationibus",
+      "corrected": "generationibus",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "generationibus",
+      "attestations": 22,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "17.4",
+      "idx": 2005,
+      "original": "diiit",
+      "corrected": "dixit",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "dixit",
+      "attestations": 251,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "17.5",
+      "idx": 1331,
+      "original": "eg4",
+      "corrected": "ego",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "ego",
+      "attestations": 337,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "17.7",
+      "idx": 282,
+      "original": "camem,",
+      "corrected": "carnem,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "carnem,",
+      "attestations": 101,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "17.17",
+      "idx": 137,
+      "original": "ot",
+      "corrected": "et",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "et",
+      "attestations": 14260,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 1
+    },
+    {
+      "ref": "18.9",
+      "idx": 247,
+      "original": "Atbenaeas",
+      "corrected": "Athenaeas",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Athenaeas",
+      "attestations": 2,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "18.23",
+      "idx": 127,
+      "original": "Indicii",
+      "corrected": "Iudicii",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Iudicii",
+      "attestations": 42,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 2
+    },
+    {
+      "ref": "18.47",
+      "idx": 278,
+      "original": "sanetis",
+      "corrected": "sanctis",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sanctis",
+      "attestations": 81,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "18.49",
+      "idx": 205,
+      "original": "teiTa",
+      "corrected": "terra",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "terra",
+      "attestations": 402,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "18.54",
+      "idx": 398,
+      "original": "Resurreiit",
+      "corrected": "Resurrexit",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Resurrexit",
+      "attestations": 18,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.1",
+      "idx": 914,
+      "original": "Acaderaicorum",
+      "corrected": "Academicorum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Academicorum",
+      "attestations": 5,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.3",
+      "idx": 44,
+      "original": "6t",
+      "corrected": "et",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "et",
+      "attestations": 14260,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.3",
+      "idx": 720,
+      "original": "unIt",
+      "corrected": "uult",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "uult",
+      "attestations": 103,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.4",
+      "idx": 1141,
+      "original": "Quaproptu",
+      "corrected": "Quapropter",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Quapropter",
+      "attestations": 55,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.4",
+      "idx": 1157,
+      "original": "VaiTO",
+      "corrected": "Varro",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "Varro",
+      "attestations": 64,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.5",
+      "idx": 135,
+      "original": "eomm,",
+      "corrected": "eorum,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "eorum,",
+      "attestations": 649,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.7",
+      "idx": 144,
+      "original": "Velum",
+      "corrected": "Verum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Verum",
+      "attestations": 477,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 1,
+      "ruleCorrected": "Uerum",
+      "review": "override: edition prints capital V"
+    },
+    {
+      "ref": "19.9",
+      "idx": 15,
+      "original": "constitnerunt",
+      "corrected": "constituerunt",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "constituerunt",
+      "attestations": 7,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.17",
+      "idx": 57,
+      "original": "COITUPtibilis,",
+      "corrected": "Corruptibilis,",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "corruptibilis,",
+      "attestations": 14,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.23",
+      "idx": 118,
+      "original": "lIn",
+      "corrected": "In",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "\"In",
+      "attestations": 8535,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "in",
+      "review": "override: leading l is a misread quotation mark; keep the capital"
+    },
+    {
+      "ref": "19.23",
+      "idx": 257,
+      "original": "cRespondit,",
+      "corrected": "Respondit,",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "\"Respondit,",
+      "attestations": 25,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "respondit,",
+      "review": "override: leading c is a misread quotation mark; keep the capital"
+    },
+    {
+      "ref": "19.23",
+      "idx": 390,
+      "original": "Traeter",
+      "corrected": "Praeter",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"Praeter",
+      "attestations": 98,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.23",
+      "idx": 716,
+      "original": "nerus",
+      "corrected": "uerus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "uerus",
+      "attestations": 48,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "19.24",
+      "idx": 12,
+      "original": "Topulus",
+      "corrected": "Populus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"Populus",
+      "attestations": 101,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "20.7",
+      "idx": 756,
+      "original": "uenim",
+      "corrected": "uerum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "uerum",
+      "attestations": 477,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 1
+    },
+    {
+      "ref": "20.9",
+      "idx": 983,
+      "original": "4neque",
+      "corrected": "neque",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "\"neque",
+      "attestations": 495,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "20.9",
+      "idx": 1190,
+      "original": "Iu",
+      "corrected": "In",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "In",
+      "attestations": 8535,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 1
+    },
+    {
+      "ref": "20.12",
+      "idx": 152,
+      "original": "Antichnstum",
+      "corrected": "Antichristum",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Antichristum",
+      "attestations": 7,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "20.14",
+      "idx": 121,
+      "original": "lVidi",
+      "corrected": "Vidi",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "\"Vidi",
+      "attestations": 33,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "uidi",
+      "review": "override: leading l is a misread quotation mark; keep the capital"
+    },
+    {
+      "ref": "20.23",
+      "idx": 699,
+      "original": "uiiae;",
+      "corrected": "uitae;",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "uitae,",
+      "attestations": 269,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "21.3",
+      "idx": 566,
+      "original": "lHinc,",
+      "corrected": "Hinc,",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "\"Hinc,",
+      "attestations": 168,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "hinc,",
+      "review": "override: leading l is a misread quotation mark; keep the capital"
+    },
+    {
+      "ref": "21.5",
+      "idx": 388,
+      "original": "lieddant",
+      "corrected": "reddant",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Reddant",
+      "attestations": 3,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "21.6",
+      "idx": 3,
+      "original": "Trorsus",
+      "corrected": "Prorsus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"Prorsus",
+      "attestations": 66,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "21.10",
+      "idx": 391,
+      "original": "corporalibua",
+      "corrected": "corporalibus",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "corporalibus",
+      "attestations": 15,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "21.13",
+      "idx": 50,
+      "original": "moiibundisque",
+      "corrected": "moribundisque",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "moribundisque",
+      "attestations": 3,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "21.13",
+      "idx": 178,
+      "original": "cSub",
+      "corrected": "Sub",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "\"Sub",
+      "attestations": 170,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0,
+      "ruleCorrected": "sub",
+      "review": "override: leading c is a misread quotation mark; keep the capital"
+    },
+    {
+      "ref": "21.24",
+      "idx": 812,
+      "original": "dimni",
+      "corrected": "diuini",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "diuini",
+      "attestations": 17,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.2",
+      "idx": 145,
+      "original": "sfld",
+      "corrected": "sed",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sed",
+      "attestations": 3199,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.3",
+      "idx": 33,
+      "original": "Hesurgent",
+      "corrected": "Resurgent",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Resurgent",
+      "attestations": 13,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.4",
+      "idx": 274,
+      "original": "quamnis",
+      "corrected": "quamuis",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "quamuis",
+      "attestations": 328,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.8",
+      "idx": 578,
+      "original": "0medicum",
+      "corrected": "medicum",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "medicum",
+      "attestations": 7,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.8",
+      "idx": 605,
+      "original": "soo",
+      "corrected": "suo",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "suo",
+      "attestations": 307,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.8",
+      "idx": 1968,
+      "original": "Totens",
+      "corrected": "Potens",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"Potens",
+      "attestations": 15,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.8",
+      "idx": 2487,
+      "original": "meum1;",
+      "corrected": "meum;",
+      "class": "ii",
+      "reason": "digit",
+      "witness": "meum\";",
+      "attestations": 199,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.8",
+      "idx": 3737,
+      "original": "indicanit",
+      "corrected": "indicauit",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "indicavit",
+      "attestations": 5,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.17",
+      "idx": 201,
+      "original": "cformauit)",
+      "corrected": "formauit)",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"formauit\"",
+      "attestations": 5,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.17",
+      "idx": 203,
+      "original": "\\'finxitf,",
+      "corrected": "\\'finxit,",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "\"finxit\",",
+      "attestations": 11,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.24",
+      "idx": 1167,
+      "original": "humaua",
+      "corrected": "humana",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "humana",
+      "attestations": 119,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.24",
+      "idx": 1400,
+      "original": "ir.",
+      "corrected": "in.",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "in",
+      "attestations": 8535,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.26",
+      "idx": 292,
+      "original": "pint",
+      "corrected": "sint",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sint",
+      "attestations": 295,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.28",
+      "idx": 126,
+      "original": "Vano",
+      "corrected": "Varro",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "Varro",
+      "attestations": 64,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 6
+    },
+    {
+      "ref": "22.29",
+      "idx": 348,
+      "original": "caeIis",
+      "corrected": "caelis",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "caelis",
+      "attestations": 28,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.29",
+      "idx": 1786,
+      "original": "incOl-porea",
+      "corrected": "incorporea",
+      "class": "ii",
+      "reason": "internal-capital",
+      "witness": "incorporea",
+      "attestations": 8,
+      "editDistance": 1,
+      "originalKeyAttestedElsewhere": 0
+    },
+    {
+      "ref": "22.30",
+      "idx": 76,
+      "original": "sempitema",
+      "corrected": "sempiterna",
+      "class": "iii",
+      "reason": "sic",
+      "witness": "sempiterna",
+      "attestations": 42,
+      "editDistance": 2,
+      "originalKeyAttestedElsewhere": 0
+    }
+  ]
+}

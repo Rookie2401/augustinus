@@ -1,0 +1,55 @@
+{
+ "id": "confessiones",
+ "title": "Confessiones",
+ "author": "Placeholder Author",
+ "language": "la",
+ "refScheme": [
+  "book",
+  "chapter",
+  "section"
+ ],
+ "edition": {
+  "editor": "Fixture Editor",
+  "series": "Fixture Series",
+  "volume": "1",
+  "year": 2000,
+  "publisher": "Fixture Press"
+ },
+ "source": {
+  "repo": "https://example.invalid/fixture",
+  "commit": "0000000000000000000000000000000000000000",
+  "file": "fixture.xml",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "books": [
+  {
+   "n": 1,
+   "title": "Liber 1 (placeholder)",
+   "file": "book-01.json",
+   "chapters": 4,
+   "sections": 12,
+   "words": 121,
+   "sha256": "4e06d477cee03d902f49b5994a367a5f3b826f883663aa9f4ad8df14c39ec3f3"
+  },
+  {
+   "n": 2,
+   "title": "Liber 2 (placeholder)",
+   "file": "book-02.json",
+   "chapters": 2,
+   "sections": 6,
+   "words": 65,
+   "sha256": "63939e816e959a49b60e93e6a7c0de19f842e5ae1cd0f2485561355fa2275f36"
+  },
+  {
+   "n": 3,
+   "title": "Liber 3 (placeholder)",
+   "file": "book-03.json",
+   "chapters": 1,
+   "sections": 3,
+   "words": 35,
+   "sha256": "c8772a5d0944bb7a81e453a23badfb5d17baa2aecb38b54385617030801767f4"
+  }
+ ]
+}

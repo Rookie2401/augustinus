@@ -1,0 +1,6 @@
+dist/
+site/
+node_modules/
+.tmp-test/
+.tmp-pages-test/
+.claude/

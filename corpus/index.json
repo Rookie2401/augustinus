@@ -1,0 +1,14 @@
+{
+  "works": [
+    {
+      "id": "confessiones",
+      "title": "Confessiones",
+      "path": "confessiones/work.json"
+    },
+    {
+      "id": "de-civitate-dei",
+      "title": "De civitate Dei",
+      "path": "de-civitate-dei/work.json"
+    }
+  ]
+}

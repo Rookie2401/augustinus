@@ -1,0 +1,91 @@
+{
+ "work": "confessiones",
+ "book": 1,
+ "title": "Liber 1 (placeholder)",
+ "chapters": [
+  {
+   "n": "pr",
+   "heading": "Praefatio (placeholder)",
+   "sections": [
+    {
+     "n": "1",
+     "ref": "1.pr.1",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+     "n": "2",
+     "ref": "1.pr.2",
+     "text": "Sed do eiusmod tempor, incididunt ut labore et dolore magna aliqua.\nUt enim ad minim veniam; quis nostrud exercitation ullamco."
+    },
+    {
+     "n": "3",
+     "ref": "1.pr.3",
+     "text": "Vivere uiuus iustus, Iuppiter ueritas: iam ueni."
+    }
+   ]
+  },
+  {
+   "n": "1",
+   "heading": "Caput placeholder <b>&</b>",
+   "sections": [
+    {
+     "n": "1",
+     "ref": "1.1.1",
+     "text": "Duis aute irure dolor in reprehenderit."
+    },
+    {
+     "n": "2",
+     "ref": "1.1.2",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\nSed do eiusmod tempor, incididunt ut labore et dolore magna aliqua."
+    },
+    {
+     "n": "3",
+     "ref": "1.1.3",
+     "text": "Ut enim ad minim veniam; quis nostrud exercitation ullamco."
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "heading": null,
+   "sections": [
+    {
+     "n": "1",
+     "ref": "1.2.1",
+     "text": "Vivere uiuus iustus, Iuppiter ueritas: iam ueni."
+    },
+    {
+     "n": "2",
+     "ref": "1.2.2",
+     "text": "Duis aute irure dolor in reprehenderit.\nLorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+     "n": "3",
+     "ref": "1.2.3",
+     "text": "Sed do eiusmod tempor, incididunt ut labore et dolore magna aliqua."
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "heading": null,
+   "sections": [
+    {
+     "n": "1",
+     "ref": "1.3.1",
+     "text": "Ut enim ad minim veniam; quis nostrud exercitation ullamco."
+    },
+    {
+     "n": "2",
+     "ref": "1.3.2",
+     "text": "Vivere uiuus iustus, Iuppiter ueritas: iam ueni.\nDuis aute irure dolor in reprehenderit."
+    },
+    {
+     "n": "3",
+     "ref": "1.3.3",
+     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,760 @@
+{
+  "description": "Print apparatus removed from section text by normalize.mjs (decision A). Each entry: ref, rule, removed (exact string), srcTokens (tokens as printed), 40 chars of context before/after. A hyphen-join entry records an end-of-line hyphenated word rejoined after its marginal number was removed (srcTokens -> joined).",
+  "countsByRule": {
+    "printed-chapter-numeral": {
+      "confessiones": 1,
+      "de-civitate-dei": 0
+    },
+    "marginal-line-number": {
+      "confessiones": 4,
+      "de-civitate-dei": 17
+    },
+    "hyphen-join": {
+      "confessiones": 0,
+      "de-civitate-dei": 5
+    },
+    "running-head": {
+      "confessiones": 0,
+      "de-civitate-dei": 1
+    }
+  },
+  "removals": [
+    {
+      "work": "confessiones",
+      "ref": "6.16.26",
+      "rule": "printed-chapter-numeral",
+      "removed": "XYI.",
+      "srcTokens": [
+        "XYI."
+      ],
+      "before": "",
+      "after": "XYI. Tibi laus, tibi gloria, fons miseri",
+      "chapter": "16",
+      "note": "OCR of XVI"
+    },
+    {
+      "work": "confessiones",
+      "ref": "7.7.11",
+      "rule": "marginal-line-number",
+      "removed": "25",
+      "srcTokens": [
+        "25"
+      ],
+      "before": " requiescendum, nec recipiebant me ista,",
+      "after": "25 ut dicerem: \"at est et bene est,\" nec",
+      "form": "between words"
+    },
+    {
+      "work": "confessiones",
+      "ref": "10.2.2",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": "m, domine, cuius oculis nuda est abyssus",
+      "after": "15 humanae conscientiae, quid occultum e",
+      "form": "between words"
+    },
+    {
+      "work": "confessiones",
+      "ref": "11.12.14",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": "eaturae creatorem et, si caeli et terrae",
+      "after": "15 nomine omnis creatura intellegitur, a",
+      "form": "between words"
+    },
+    {
+      "work": "confessiones",
+      "ref": "13.1.1",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": "deus meus, misericordia mea, qui fecisti",
+      "after": "15 me et oblitum tui non oblitus es. inu",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "2.1",
+      "rule": "marginal-line-number",
+      "removed": "25",
+      "srcTokens": [
+        "25"
+      ],
+      "before": "endum esse respondentibus semper existi-",
+      "after": "25 memus? Nam qui uel non possunt intell",
+      "form": "after end-of-line hyphen",
+      "hyphenJoin": true
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "2.1",
+      "rule": "hyphen-join",
+      "removed": "-",
+      "srcTokens": [
+        "existi-",
+        "25",
+        "memus?"
+      ],
+      "joined": "existimemus?",
+      "before": " respondendum esse respondentibus semper",
+      "after": "Nam qui uel non possunt intellegere quod"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "12.27",
+      "rule": "marginal-line-number",
+      "removed": "5",
+      "srcTokens": [
+        "5"
+      ],
+      "before": "edicent, quorum in nobis operationem, ut",
+      "after": "5 quantum possumus fugiamus et euadamus,",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "14.1",
+      "rule": "marginal-line-number",
+      "removed": "25",
+      "srcTokens": [
+        "25"
+      ],
+      "before": "scripturas nostras merito appellare pos-",
+      "after": "25 semus. Una quippe est hominum secundu",
+      "form": "after end-of-line hyphen",
+      "hyphenJoin": true
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "14.1",
+      "rule": "hyphen-join",
+      "removed": "-",
+      "srcTokens": [
+        "pos-",
+        "25",
+        "semus."
+      ],
+      "joined": "possemus.",
+      "before": "ndum scripturas nostras merito appellare",
+      "after": "Una quippe est hominum secundum carnem, "
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "5",
+      "srcTokens": [
+        "5"
+      ],
+      "before": "",
+      "after": "5 Sed cum hoc dixero, continuo referetur",
+      "form": "unit-initial (first token of the section)"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "10",
+      "srcTokens": [
+        "10"
+      ],
+      "before": "teque diffusam in hoc conscribendum men-",
+      "after": "10 dacium uno consilio conspirare potuis",
+      "form": "after end-of-line hyphen",
+      "hyphenJoin": true
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "hyphen-join",
+      "removed": "-",
+      "srcTokens": [
+        "men-",
+        "10",
+        "dacium"
+      ],
+      "joined": "mendacium",
+      "before": "ge lateque diffusam in hoc conscribendum",
+      "after": "uno consilio conspirare potuisse et, dum"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": "ienigenis inuidisse et communicato istuc",
+      "after": "15 fecisse consilio: quis non uideat qui",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "10",
+      "srcTokens": [
+        "10"
+      ],
+      "before": "rius adbitis et postea detractis per tot",
+      "after": "10 generationes continuata parilitas, ne",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": " intentum ad aliquid, quod facile possit",
+      "after": "15 intellegi uel quod appareat utiliter ",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "10",
+      "srcTokens": [
+        "10"
+      ],
+      "before": "um est, cui profunditas utilitatis huius",
+      "after": "10 appareat? Hic uero, ubi per tot conte",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "15",
+      "srcTokens": [
+        "15"
+      ],
+      "before": "non addiderat ante natum. Sic factum est",
+      "after": "15 ut hic nulla esset inter codices utro",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "20",
+      "srcTokens": [
+        "20"
+      ],
+      "before": "tius addi centum solent, et post genitum",
+      "after": "20 Lamech conplendam restituuntur ad sum",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "rule": "marginal-line-number",
+      "removed": "25",
+      "srcTokens": [
+        "25"
+      ],
+      "before": "em idoneam generationi filiorum, propter",
+      "after": "25 quam in aliis centum illos annos, ubi",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.15",
+      "rule": "marginal-line-number",
+      "removed": "30",
+      "srcTokens": [
+        "30"
+      ],
+      "before": "ac autem, inquit, genuit lacob; quur non",
+      "after": "30 dixit Esau, qui eius primogenitus fui",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.23",
+      "rule": "marginal-line-number",
+      "removed": "10",
+      "srcTokens": [
+        "10"
+      ],
+      "before": "enda curauimus. Nonnulli sane Erythraeam",
+      "after": "Si-10 byllam non Romuli, sed belli Troia",
+      "form": "attached to end-of-line hyphen",
+      "hyphenJoin": true
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.23",
+      "rule": "hyphen-join",
+      "removed": "-",
+      "srcTokens": [
+        "Si-10",
+        "byllam"
+      ],
+      "joined": "Sibyllam",
+      "before": "enda curauimus. Nonnulli sane Erythraeam",
+      "after": "non Romuli, sed belli Troiani tempore fu"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.28",
+      "rule": "running-head",
+      "removed": "uciuitate dei lib. XVIII . cap 27. 28.305",
+      "srcTokens": [
+        "uciuitate",
+        "dei",
+        "lib.",
+        "XVIII",
+        ".",
+        "cap",
+        "27.",
+        "28.305"
+      ],
+      "before": "enetratur. Sed aliquid inde sumendum est",
+      "after": "uciuitate dei lib. XVIII . cap 27. 28.30"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.28",
+      "rule": "marginal-line-number",
+      "removed": "5",
+      "srcTokens": [
+        "5"
+      ],
+      "before": "tione populi gentium, qui prius non per-",
+      "after": "5 tinebat ad Deum, etiam apostoli intell",
+      "form": "after end-of-line hyphen",
+      "hyphenJoin": true
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.28",
+      "rule": "hyphen-join",
+      "removed": "-",
+      "srcTokens": [
+        "per-",
+        "5",
+        "tinebat"
+      ],
+      "joined": "pertinebat",
+      "before": " uocatione populi gentium, qui prius non",
+      "after": "ad Deum, etiam apostoli intellexerunt. E"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.28",
+      "rule": "marginal-line-number",
+      "removed": "20",
+      "srcTokens": [
+        "20"
+      ],
+      "before": "ii Israel sine rege, sine principe, sine",
+      "after": "20 sacrificio, sine altari, sine sacerdo",
+      "form": "between words"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.29",
+      "rule": "marginal-line-number",
+      "removed": "10",
+      "srcTokens": [
+        "10"
+      ],
+      "before": "cuntur minores, quia sermones eorum sunt",
+      "after": "10 breues in eorum conparatione, qui mai",
+      "form": "between words"
+    }
+  ],
+  "remainingDigitTokens": [
+    {
+      "work": "confessiones",
+      "ref": "1.7.11",
+      "token": "abundante1",
+      "bare": false,
+      "index": 217,
+      "before": "t, in fonte lactis ubertim manante atque",
+      "after": "opis egentissimum et illo adhuc uno alim"
+    },
+    {
+      "work": "confessiones",
+      "ref": "1.16.26",
+      "token": "deus1",
+      "bare": false,
+      "index": 197,
+      "before": "m iudicem sobrium licebat. et tamen ego,",
+      "after": "meus, in cuius conspectu iam secura est "
+    },
+    {
+      "work": "confessiones",
+      "ref": "1.17.27",
+      "token": "0",
+      "bare": true,
+      "index": 93,
+      "before": "uenter uestientibus. ut quid mihi illud,",
+      "after": "uera uita, deus meus? quid mihi recitant"
+    },
+    {
+      "work": "confessiones",
+      "ref": "2.6.12",
+      "token": "0",
+      "bare": true,
+      "index": 6,
+      "before": "Quid ego miser in te amaui,",
+      "after": "furtum meum, 0 facinus1 illud meum noctu"
+    },
+    {
+      "work": "confessiones",
+      "ref": "2.6.12",
+      "token": "0",
+      "bare": true,
+      "index": 9,
+      "before": "id ego miser in te amaui, 0 furtum meum,",
+      "after": "facinus1 illud meum nocturnum sexti deci"
+    },
+    {
+      "work": "confessiones",
+      "ref": "2.6.12",
+      "token": "facinus1",
+      "bare": false,
+      "index": 10,
+      "before": " ego miser in te amaui, 0 furtum meum, 0",
+      "after": "illud meum nocturnum sexti decimi anni a"
+    },
+    {
+      "work": "confessiones",
+      "ref": "6.6.9",
+      "token": "inridebus.1",
+      "bare": false,
+      "index": 6,
+      "before": "iabam honoribus, lucris, coniugio, et tu",
+      "after": "patiebar in eis cupiditatibus amarissima"
+    },
+    {
+      "work": "confessiones",
+      "ref": "8.2.3",
+      "token": "1oparticeps,",
+      "bare": false,
+      "index": 156,
+      "before": "erator idolorum sacrorumque sacrilegorum",
+      "after": "quibus tunc tota fere Romana nobilitas i"
+    },
+    {
+      "work": "confessiones",
+      "ref": "8.4.9",
+      "token": "1",
+      "bare": true,
+      "index": 18,
+      "before": "amemus, curramus. nonne multi ex profun-",
+      "after": "diore tartaro caecitatis quam Victorinus"
+    },
+    {
+      "work": "confessiones",
+      "ref": "8.4.9",
+      "token": "1",
+      "bare": true,
+      "index": 86,
+      "before": "noti, multis sunt auctoritati ad salutem",
+      "after": "et multis praeeunt secuturis, ideoque mu"
+    },
+    {
+      "work": "confessiones",
+      "ref": "8.9.21",
+      "token": "216",
+      "bare": true,
+      "index": 22,
+      "before": " hominum et tenebrosissimae contritiones",
+      "after": "filiorum Adam. unde hoc monstrum? et qua"
+    },
+    {
+      "work": "confessiones",
+      "ref": "10.34.52",
+      "token": "0",
+      "bare": true,
+      "index": 0,
+      "before": "",
+      "after": "lux, quam uidebat Tobis, cum clausis ist"
+    },
+    {
+      "work": "confessiones",
+      "ref": "11.31.41",
+      "token": "1",
+      "bare": true,
+      "index": 150,
+      "before": "tium. sicut ergo nosti in principio cae-",
+      "after": "u m et terram sine uarietate notitiae tu"
+    },
+    {
+      "work": "confessiones",
+      "ref": "12.10.10",
+      "token": "0",
+      "bare": true,
+      "index": 0,
+      "before": "",
+      "after": "ueritas, lumen cordis mei, non tenebrae "
+    },
+    {
+      "work": "confessiones",
+      "ref": "13.25.38",
+      "token": "conmonet7",
+      "bare": false,
+      "index": 11,
+      "before": "s meus, quod me consequens tua scriptura",
+      "after": "et dicam nec uerebor. uera enim dicam te"
+    },
+    {
+      "work": "confessiones",
+      "ref": "13.26.40",
+      "token": "0",
+      "bare": true,
+      "index": 3,
+      "before": "Vnde ergo gaudes,",
+      "after": "Paule magne? unde gaudes, unde pasceris,"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "1.6",
+      "token": "i1\\'at08).",
+      "bare": false,
+      "index": 236,
+      "before": ", <relinquamus>, inquit <Tarentinis deos",
+      "after": "Cum igitur nec illius fletum nec huius r"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "1.33",
+      "token": "0",
+      "bare": true,
+      "index": 0,
+      "before": "",
+      "after": "mentes amentes! quis est hic tantus non "
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "2.19",
+      "token": "est.3",
+      "bare": false,
+      "index": 56,
+      "before": "eo iuuentus luxu adque auaritia corrupta",
+      "after": "Legant nobis contra luxum et auaritiam p"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "6.6",
+      "token": "0",
+      "bare": true,
+      "index": 0,
+      "before": "",
+      "after": "Marce Varro, cum sis homo omnium acutiss"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "7.1",
+      "token": "3-e6\\'Cti\\'tcx",
+      "bare": false,
+      "index": 23,
+      "before": " Graeco expressius transferant quod illi",
+      "after": "appellant) — hanc ergo diuinitatem siue "
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "7.24",
+      "token": "conueniat.1",
+      "bare": false,
+      "index": 208,
+      "before": "ehementer ferum, quod non subigi colique",
+      "after": "Deinde adiungit et dicit, Tellurem matre"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "8.8",
+      "token": "\\\\10",
+      "bare": false,
+      "index": 96,
+      "before": "sse posse credebant, finali quodam bono,",
+      "after": "beati essent, quo cuncta quae agebant re"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "10.25",
+      "token": "quaesiui.1",
+      "bare": false,
+      "index": 308,
+      "before": "in talium rerum desiderio deos alios non",
+      "after": "Ac per hoc sequitur: Tenuisti manum dext"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "11.23",
+      "token": "nep2",
+      "bare": false,
+      "index": 125,
+      "before": " culpatur. In libris enim, quos appellat",
+      "after": "ἀρχω̄ν, id est de principiis, hoc sensit"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "13.24",
+      "token": "7cvoVjv,",
+      "bare": false,
+      "index": 678,
+      "before": "a, quod solet dici Spiritus sanctus, sed",
+      "after": "quod nomen in creatura quam in Creatore "
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.7",
+      "token": "9",
+      "bare": true,
+      "index": 313,
+      "before": "ibus loqueretur: Non sicut Cain, inquit,",
+      "after": "ex maligno erat et occidit fratrem suum;"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.13",
+      "token": "1!5",
+      "bare": false,
+      "index": 168,
+      "before": " scriptoris error. Sed hoc in illa quae-",
+      "after": "stione de uita Mathusalae non absurdum e"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "15.20",
+      "token": "uolebat?1",
+      "bare": false,
+      "index": 63,
+      "before": "erationibus ex Cain et quo eas perducere",
+      "after": "Respondetur: Usque ad diluuium, quo totu"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "16.6",
+      "token": "\\'nonne1,",
+      "bare": false,
+      "index": 363,
+      "before": "dimus particulam, id est W, ut diceremus",
+      "after": "quoniam uocem pronuntiantis non possumus"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "17.5",
+      "token": "eg4",
+      "bare": false,
+      "index": 1331,
+      "before": " de quo dicit sacerdos ipse: Panis, quem",
+      "after": "dedero, caro mea est pro saeculi uita. I"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.28",
+      "token": "i5",
+      "bare": false,
+      "index": 138,
+      "before": "m innitentes et adscendentes agnoscantur",
+      "after": "a terra. Istos autem carnaliter Israelit"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "18.39",
+      "token": "7pa[i{iatostoaif«>Yoy(:,",
+      "bare": false,
+      "index": 67,
+      "before": "litteras nossent. Hos appellat scriptura",
+      "after": "qui Latine dici possunt litterarum induc"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "19.3",
+      "token": "6t",
+      "bare": false,
+      "index": 44,
+      "before": "tura duo esse quaedam, corpus et animam.",
+      "after": "horum quidem duorum melius esse animam l"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "19.19",
+      "token": "67cioxojrslv,",
+      "bare": false,
+      "index": 238,
+      "before": "gerens; oxoso? quippe intentio est; ergo",
+      "after": "si uelimus, Latine superintendere possum"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "20.5",
+      "token": "\\'Condemnabunt1,",
+      "bare": false,
+      "index": 150,
+      "before": "recturos esse praedixit. Nec ideo dixit:",
+      "after": "quia ipsi iudicabunt; sed quia ex ipsoru"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "20.5",
+      "token": "108",
+      "bare": true,
+      "index": 250,
+      "before": "one saeculi. Mittet filius hominis ange-",
+      "after": "suos, et colligunt de regno eius omnia s"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "20.9",
+      "token": "4neque",
+      "bare": false,
+      "index": 983,
+      "before": "im est non consentiunt, non subiciuntur;",
+      "after": "accipiunt inscriptionem>, notam scilicet"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "20.16",
+      "token": "81:",
+      "bare": false,
+      "index": 182,
+      "before": "uatis. Quod autem ait: Et mare iam non e",
+      "after": "utrum maximo illo ardore siccetur an et "
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "20.21",
+      "token": "1m",
+      "bare": false,
+      "index": 383,
+      "before": "insolita nobis beatitudo illa suscipiet.",
+      "after": "ib uidebimus, et gaudebit cor nostrum. N"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "22.8",
+      "token": "0medicum",
+      "bare": false,
+      "index": 578,
+      "before": "ros. Adhibuerunt et alium grandaeuum iam",
+      "after": "satisque in illa arte laudatum (adhuc en"
+    },
+    {
+      "work": "de-civitate-dei",
+      "ref": "22.8",
+      "token": "meum1;",
+      "bare": false,
+      "index": 2487,
+      "before": " ore habebat: \\'Christe, accipe spiritum",
+      "after": "cum haec uerba beatissimi Stephani, quan"
+    }
+  ]
+}

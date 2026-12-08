@@ -1,0 +1,226 @@
+{
+  "id": "de-civitate-dei",
+  "title": "De civitate Dei",
+  "author": "Aurelius Augustinus",
+  "language": "la",
+  "refScheme": [
+    "book",
+    "chapter"
+  ],
+  "edition": {
+    "editor": "Emmanuel Hoffmann",
+    "series": "Corpus scriptorum ecclesiasticorum Latinorum",
+    "volume": "40",
+    "year": "1899-1900",
+    "publisher": "F. Tempsky; G. Freytag (Prague, Vienna, Leipzig)"
+  },
+  "source": {
+    "repo": "OpenGreekAndLatin/csel-dev",
+    "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+    "file": "data/stoa0040/stoa003/stoa0040.stoa003.opp-lat3.xml",
+    "sha256": "ee65f8941721f4ccb9425ea90412581334c075238102986c9978fda503a716f4",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "modifications": "Adapted from the source TEI: critical apparatus, footnotes, page and line furniture removed; lines rejoined; a small number of OCR errors corrected against a second witness (every change is logged in CORRECTIONS.json and FURNITURE-REMOVED.json). Wording and orthography otherwise follow the printed edition.",
+  "books": [
+    {
+      "n": 1,
+      "title": "LIBER I.",
+      "file": "book-01.json",
+      "chapters": 37,
+      "sections": 37,
+      "words": 11057,
+      "sha256": "b0dd7b31b4d28a9531cb1d2befcbc39558c36720cbb08481123060b773c7fce9"
+    },
+    {
+      "n": 2,
+      "title": "LIBER II.",
+      "file": "book-02.json",
+      "chapters": 29,
+      "sections": 29,
+      "words": 10016,
+      "sha256": "23ff220359b9e1c6a528592d13664c74bde72ab109426fac5351584303dff74b"
+    },
+    {
+      "n": 3,
+      "title": "LIBER III",
+      "file": "book-03.json",
+      "chapters": 31,
+      "sections": 31,
+      "words": 10740,
+      "sha256": "644bbc9863f72d5ab3ffe9d03c8af633d4cd682108c183c22ac9bedfc1b16ad3"
+    },
+    {
+      "n": 4,
+      "title": "LIBER IIII.",
+      "file": "book-04.json",
+      "chapters": 34,
+      "sections": 34,
+      "words": 10394,
+      "sha256": "7df2ad02f2a1b6b60c64f4c62f123cec592f424eda39fde4cbb1a61e043c9a83"
+    },
+    {
+      "n": 5,
+      "title": "LIBER V.",
+      "file": "book-05.json",
+      "chapters": 27,
+      "sections": 27,
+      "words": 12229,
+      "sha256": "0dfc1ccdc7c7c52d0068ba6623cfe311d49a6b94e0cfe4b7b456c01bcc0e2472"
+    },
+    {
+      "n": 6,
+      "title": "LIBER VI.",
+      "file": "book-06.json",
+      "chapters": 13,
+      "sections": 13,
+      "words": 7348,
+      "sha256": "8b57e4e654557d2959eaed09eb890eb015e4890faf63efd5c47d008edc66e651"
+    },
+    {
+      "n": 7,
+      "title": "LIBER VII.",
+      "file": "book-07.json",
+      "chapters": 36,
+      "sections": 36,
+      "words": 11282,
+      "sha256": "a903192f6902c65c38500efd2add176161bc065d5f96b5999809dfa496fcfdc8"
+    },
+    {
+      "n": 8,
+      "title": "LIBER VIII.",
+      "file": "book-08.json",
+      "chapters": 27,
+      "sections": 27,
+      "words": 11586,
+      "sha256": "aa283fd6f5be08736cbab540f2efa6e014bed9f15adcb74511fcb69366735117"
+    },
+    {
+      "n": 9,
+      "title": "LIBER VIIII.",
+      "file": "book-09.json",
+      "chapters": 23,
+      "sections": 23,
+      "words": 7375,
+      "sha256": "ca5b922af5fb74b5a5ddc93dbd405e0be92290794f139682f0462f957cd21965"
+    },
+    {
+      "n": 10,
+      "title": "LIBER X.",
+      "file": "book-10.json",
+      "chapters": 32,
+      "sections": 32,
+      "words": 14246,
+      "sha256": "bd7ba2394d82d077cec5abfa34bfa93f6fd0cbea5f67e5baf88050f12b6d9736"
+    },
+    {
+      "n": 11,
+      "title": "LIBER XI.",
+      "file": "book-11.json",
+      "chapters": 34,
+      "sections": 34,
+      "words": 12033,
+      "sha256": "70d77a044fa1577dd3650d8246cd4b8c1ba3518a4d1b61bdc1b0862d6d4396b6"
+    },
+    {
+      "n": 12,
+      "title": "LIBER XII.",
+      "file": "book-12.json",
+      "chapters": 28,
+      "sections": 28,
+      "words": 10612,
+      "sha256": "d9f00eb28746bc1f6ee4e56e093ca7b68b3295d6c3cb5f8bb12ca1a08464b715"
+    },
+    {
+      "n": 13,
+      "title": "LIBER XIII.",
+      "file": "book-13.json",
+      "chapters": 24,
+      "sections": 24,
+      "words": 10105,
+      "sha256": "bf062260a401b5e4f7effb8024b845e64640b1af26c791021867092b1e4fb58a"
+    },
+    {
+      "n": 14,
+      "title": "LIBER XIIII.",
+      "file": "book-14.json",
+      "chapters": 28,
+      "sections": 28,
+      "words": 12657,
+      "sha256": "4772f0eead014b7f7760ef218e7b9393718224f208c8c655597e537b7c0fe1b1"
+    },
+    {
+      "n": 15,
+      "title": "LIBER XV.",
+      "file": "book-15.json",
+      "chapters": 27,
+      "sections": 27,
+      "words": 14792,
+      "sha256": "e3e5ac3db2b2f9f009d8f4d6752058684b8ff0719fa3c7ee7b14e27f2fd7afd0"
+    },
+    {
+      "n": 16,
+      "title": "LIBER XVI.",
+      "file": "book-16.json",
+      "chapters": 43,
+      "sections": 43,
+      "words": 17564,
+      "sha256": "ac00319883c27b3f8b62b1d5386b7342a6d6b5164421bedc3f2d755af1a4d7c7"
+    },
+    {
+      "n": 17,
+      "title": "LIBER XVII.",
+      "file": "book-17.json",
+      "chapters": 24,
+      "sections": 24,
+      "words": 13995,
+      "sha256": "49dd2c3867e83c049a237a2ae1f6bfc712cf07640aec2781042b22e9f4eed165"
+    },
+    {
+      "n": 18,
+      "title": "LIBER XVIII.",
+      "file": "book-18.json",
+      "chapters": 54,
+      "sections": 54,
+      "words": 20888,
+      "sha256": "098a7bb3436352c4995d3ca5cae3461d2a280a928c4fc7c58145580289c498d6"
+    },
+    {
+      "n": 19,
+      "title": "LIBER XVIIII.",
+      "file": "book-19.json",
+      "chapters": 28,
+      "sections": 28,
+      "words": 14480,
+      "sha256": "da5c0623a9ec5db44701497087c329002e722e9957fb6b9ecb441820ad209de3"
+    },
+    {
+      "n": 20,
+      "title": "LIBER XX.",
+      "file": "book-20.json",
+      "chapters": 30,
+      "sections": 30,
+      "words": 20009,
+      "sha256": "3b43242fb21f79531d7b6b99abc9ad2d6084dc7bd96d808b857aba665e955b3d"
+    },
+    {
+      "n": 21,
+      "title": "LIBER XXI.",
+      "file": "book-21.json",
+      "chapters": 27,
+      "sections": 27,
+      "words": 15668,
+      "sha256": "463b3e73cfa60855b729eef22105006390b1887740ff62891f17a319dc084724"
+    },
+    {
+      "n": 22,
+      "title": "LIBER XXII.",
+      "file": "book-22.json",
+      "chapters": 30,
+      "sections": 30,
+      "words": 19933,
+      "sha256": "3f47d4fae15daee5c9291deba23894926f80ef69f847a10998e95e79584f8abf"
+    }
+  ]
+}
