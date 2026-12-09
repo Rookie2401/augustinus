@@ -1,0 +1,11 @@
+{
+  "reader": "Augustinus edition of Biblia (go-v0, packages/biblia)",
+  "sourceRepository": "Rookie2401/go-v0",
+  "sourceBranch": "feat/biblia-augustinus",
+  "sourceCommit": "89fff56e5",
+  "builtWith": "BIBLIA_SERVICE_URL=https://go-v0.onrender.com npm run biblia:build-standalone-augustinus",
+  "buildId": "cb4a413a405a",
+  "dataId": "b301a804e22c",
+  "corpusCommit": "6952cb4",
+  "builtOn": "2026-12-08"
+}

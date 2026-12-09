@@ -1,4 +1,8 @@
 # Manual GitHub Pages deployment. Deliberately NOT triggered by push: run it from the Actions tab when approved.
+#
+# What is deployed is the reader in `edition/`: the Augustinus edition of Biblia, built from the go-v0 source and committed here as built
+# (`edition/BUILD.json` names the source commit). The corpus is validated against the raw CSEL sources first, and `edition.mjs` refuses to
+# assemble the site when the edition's text files were not made from this corpus.
 name: Deploy to GitHub Pages
 
 on:
@@ -25,8 +29,8 @@ jobs:
         run: node orthotext/validate.mjs
       - name: Test
         run: npm test
-      - name: Build Pages site
-        run: node build.mjs --pages
+      - name: Assemble the Pages site from the built edition
+        run: node edition.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
